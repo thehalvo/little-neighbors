@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="8 28 304 304" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Moss the koala with eucalyptus">
+  <title>Moss the koala with eucalyptus</title>
+  <g id="koala_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#a6b1a6" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="koala_head" inkscape:label="Head">
+    <g id="koala_head_shape" inkscape:label="Head shape">
+      <path d="M62 198 C61 140 103 106 159 105 C217 104 260 139 258 204 C259 247 208 286 159 286 C107 287 59 248 62 198Z" fill="#a6b1a6" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M105 263 Q159 287 213 263 Q165 304 105 263Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="koala_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M144.5 142.6l.7 -.4M101.8 145.3l.5 .1M122.7 191.7l.12 .1M212.9 140.8l.3 -.7M201.2 216.2l.12 .1M228.4 204.3l.12 .1M167.8 256.9l.12 .1M177.6 252.6l.12 .1M179.8 211.8l.12 .1M96.2 145.9l.4 .2M214.7 166.8l.12 .1M109.1 201.1l.7 -.4M85.2 211.5l.7 -.4M92.6 220.6l.5 .1M210.8 216.1l.12 .1M137.3 166.9l.5 .1M218.2 196.3l.12 .1M181.7 186.3l.7 -.4M90.9 151.4l.5 .1M160.9 238l.3 -.7M177.1 145.6l.3 -.7M169.3 232.5l.5 .1M119 182.7l.5 .1M186.3 172.5l.4 .2M90.9 179.7l.3 -.7M187.5 264.5l.3 -.7M147.9 190.1l.5 .1M101.9 140.6l.4 .2M133.2 222.9l.3 -.7M173.3 197.2l.7 -.4M150.5 196.8l.7 -.4M137 163.6l.4 .2M145.4 186.3l.5 .1M164.5 226.2l.4 .2M127.9 122.4l.7 -.4M147.2 164.6l.4 .2M204.3 149l.3 -.7M177.3 207.2l.5 .1M98.3 220.4l.7 -.4M104.4 157.9l.12 .1M215.7 176.5l.12 .1M163.6 268.4l.7 -.4M181.8 137.5l.12 .1M174.7 228.9l.12 .1M181.3 268.3l.7 -.4M212 221.1l.3 -.7M222.9 154.8l.5 .1M104.6 140.5l.12 .1M131.5 168.9l.5 .1M130.2 181.4l.7 -.4M141 124.2l.5 .1M155.5 173.7l.4 .2M126.2 194l.4 .2M142.9 154.5l.7 -.4M143.4 232.2l.3 -.7M117.9 132.6l.3 -.7M169.9 183.4l.5 .1M104.8 223l.5 .1M205.6 132.5l.5 .1M177.9 125.2l.3 -.7M207.9 235.6l.4 .2M215.2 164.9l.7 -.4M184.8 202.2l.12 .1M197.4 169.4l.5 .1M183.6 175.5l.4 .2M169.3 153.5l.7 -.4M205.6 147.2l.3 -.7M160.7 152l.12 .1M179 246.9l.12 .1M91.1 167.8l.12 .1M154.5 238.7l.4 .2M124.4 188.4l.4 .2M192.6 166.1l.3 -.7M209 231.7l.7 -.4M233.8 195.9l.5 .1M207.9 174.1l.7 -.4M176.3 132.4l.12 .1M114.2 232.7l.7 -.4" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M199 129.1l.12 .1M138.3 192.6l.5 .1M109 134l.7 -.4M159.3 232.9l.4 .2M117.4 141.5l.3 -.7M234 185.2l.5 .1M210 138.8l.4 .2M177.6 169.3l.12 .1M216.3 179.9l.5 .1M193.8 214l.5 .1M206.3 216.2l.12 .1M144.1 142.6l.12 .1M79.9 186.1l.7 -.4M239.6 178.8l.12 .1M178.6 269.6l.5 .1M233.4 188.7l.5 .1M158.3 197.7l.7 -.4M166.3 178l.5 .1M179.8 118.3l.4 .2M189.9 219.8l.7 -.4M111.2 171.7l.7 -.4M160.9 208l.5 .1M215.1 203.7l.12 .1M220.3 163.4l.4 .2M149.3 176.5l.7 -.4M166.3 134l.5 .1M122.4 142.6l.3 -.7M188.9 224.6l.12 .1M176.7 266.4l.5 .1M109.8 215.3l.7 -.4M186.6 231.9l.3 -.7M186.8 144.1l.7 -.4M153.6 212.8l.4 .2M152.9 236.4l.3 -.7M191.3 233l.7 -.4M205.6 231.8l.4 .2M171.4 261.5l.5 .1M201.5 141.8l.12 .1M147.5 265.4l.7 -.4" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="koala_ear_left" inkscape:label="Ear left" transform="translate(67 136) rotate(-17) scale(1 1)">
+      <ellipse cx="0" cy="0" rx="45" ry="49" fill="#a6b1a6" stroke="#392d26" stroke-width="2.23"/>
+      <ellipse cx="1" cy="0" rx="27.9" ry="32.83" fill="#dddcca" stroke="#392d26" stroke-width="1.46"/>
+      <path d="M-20.7 -13.72 Q-7.65 -37.730000000000004 17.1 -21.07" fill="none" stroke="#392d26" stroke-width="2" opacity="0.15"/>
+      <g transform="translate(0 0) scale(1.5 1.5)">
+        <path d="M-21 11 l2 4 M-15 19 l2 3 M-10 20 l2 3 M13 -21 l4 3 M17 -15 l2 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+      <path d="M-28 -36 l-6 -10 M-33 -31 l-7 -4 M-42 12 l-8 0 M-37 25 l-7 4 M-20 42 l-3 6" fill="none" stroke="#392d26" stroke-width="1.32" opacity="0.67"/>
+    </g>
+    <g id="koala_ear_right" inkscape:label="Ear right" transform="translate(253 134) rotate(-14) scale(-1 1)">
+      <ellipse cx="0" cy="0" rx="45" ry="49" fill="#a6b1a6" stroke="#392d26" stroke-width="2.23"/>
+      <ellipse cx="1" cy="0" rx="27.9" ry="32.83" fill="#dddcca" stroke="#392d26" stroke-width="1.46"/>
+      <path d="M-20.7 -13.72 Q-7.65 -37.730000000000004 17.1 -21.07" fill="none" stroke="#392d26" stroke-width="2" opacity="0.15"/>
+      <g transform="translate(0 0) scale(1.5 1.5)">
+        <path d="M-21 11 l2 4 M-15 19 l2 3 M-10 20 l2 3 M13 -21 l4 3 M17 -15 l2 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+      <path d="M-28 -36 l-6 -10 M-33 -31 l-7 -4 M-42 12 l-8 0 M-37 25 l-7 4 M-20 42 l-3 6" fill="none" stroke="#392d26" stroke-width="1.32" opacity="0.67"/>
+    </g>
+    <g id="koala_face" inkscape:label="Face">
+      <g id="koala_coat_markings" inkscape:label="Coat markings">
+        <g transform="translate(90 216) scale(0.8 0.8)">
+          <path d="M-6 2 l-2 3 M0 1 l-3.5 4 M-4 -5 l1 -2 M6 0 l-2.5 3 M9 6 l-1.5 2" fill="none" stroke="#392d26" stroke-width="1.12" opacity="0.68"/>
+        </g>
+        <g transform="translate(320 0) scale(-1 1)">
+          <g transform="translate(90 216) scale(0.8 0.8)">
+            <path d="M-6 2 l-2 3 M0 1 l-3.5 4 M-4 -5 l1 -2 M6 0 l-2.5 3 M9 6 l-1.5 2" fill="none" stroke="#392d26" stroke-width="1.12" opacity="0.68"/>
+          </g>
+        </g>
+        <path d="M103 241 l3 4 M110 242 l2 3 M115 241 l2 2 M94 227 l3 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M103 241 l3 4 M110 242 l2 3 M115 241 l2 2 M94 227 l3 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        </g>
+        <path d="M147 125 l2 -4 M152 124 l1 -4 M158 125 l.5 -3 M163 124 v-4 M169 125 l-1 -3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+      <g id="koala_blush" inkscape:label="Blush">
+        <ellipse cx="108" cy="215" rx="16" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 108 215)" opacity="0.46"/>
+        <ellipse cx="111" cy="213" rx="13" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 111 213)" opacity="0.22"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="108" cy="215" rx="16" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 108 215)" opacity="0.46"/>
+          <ellipse cx="111" cy="213" rx="13" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 111 213)" opacity="0.22"/>
+        </g>
+      </g>
+      <g id="koala_brow_left" inkscape:label="Brow left" transform="translate(120 162) rotate(-5) scale(1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="koala_lid_left" inkscape:label="Lid left" transform="translate(119 187) rotate(5) scale(1.05 1)">
+        <path d="M-11 -2 Q-1 6 11 -3 Q9 2 6 3 Q-3 10 -11 -2Z" fill="#302923" stroke="none"/>
+        <path d="M-11 -2 Q0 6 11 -3" fill="none" stroke="#392d26" stroke-width="1.62"/>
+      </g>
+      <g id="koala_brow_right" inkscape:label="Brow right" transform="translate(200 161) rotate(1) scale(-1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="koala_lid_right" inkscape:label="Lid right" transform="translate(201 186) rotate(-5) scale(1.05 1)">
+        <path d="M-11 -2 Q-1 6 11 -3 Q9 2 6 3 Q-3 10 -11 -2Z" fill="#302923" stroke="none"/>
+        <path d="M-11 -2 Q0 6 11 -3" fill="none" stroke="#392d26" stroke-width="1.62"/>
+      </g>
+      <g id="koala_snout" inkscape:label="Snout">
+        <g id="koala_nose" inkscape:label="Nose">
+          <path d="M136 221 C135 198 145 180 162 181 C176 181 185 198 184 222 C183 239 175 247 160 247 C145 247 136 234 136 221Z" fill="#3c3c36" stroke="#392d26" stroke-width="1.96"/>
+          <path d="M144 210 Q145 189 160 188 Q169 188 162 191 Q151 194 146 210Z" fill="#fff8e9" stroke="none" opacity="0.24"/>
+          <ellipse cx="145" cy="214" rx="1.8" ry="1.8" fill="#fff8e9" stroke="none" opacity="0.25"/>
+          <ellipse cx="149" cy="233" rx="4.2" ry="3.3" fill="#242722" stroke="none" transform="rotate(32 149 233)"/>
+          <g transform="translate(320 0) scale(-1 1)">
+            <ellipse cx="149" cy="233" rx="4.2" ry="3.3" fill="#242722" stroke="none" transform="rotate(32 149 233)"/>
+          </g>
+        </g>
+        <g id="koala_smile" inkscape:label="Smile">
+          <path d="M149 251 Q159 260 172 250" fill="none" stroke="#392d26" stroke-width="1.78"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="koala_holding" inkscape:label="Holding">
+    <g id="koala_treat" inkscape:label="Treat" transform="translate(160 280) scale(0.81 0.81) translate(-60 -60)">
+      <g id="koala_snack" inkscape:label="Snack">
+        <path d="M23 107 Q62 69 77 25" fill="none" stroke="#392d26" stroke-width="7.2"/>
+        <path d="M23 107 Q62 69 77 25" fill="none" stroke="#848253" stroke-width="3.2" opacity="1"/>
+        <g transform="translate(47 80) rotate(-28)">
+          <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#8eaa7a" stroke="#392d26" stroke-width="2.15"/>
+          <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+          <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+        </g>
+        <g transform="translate(54 71) rotate(107)">
+          <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#74997c" stroke="#392d26" stroke-width="2.15"/>
+          <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+          <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+        </g>
+        <g transform="translate(65 54) rotate(-50) scale(0.88 0.88)">
+          <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#799b80" stroke="#392d26" stroke-width="2.15"/>
+          <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+          <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+        </g>
+        <g transform="translate(70 44) rotate(81) scale(0.88 0.88)">
+          <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#97b089" stroke="#392d26" stroke-width="2.15"/>
+          <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+          <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+        </g>
+        <g transform="translate(72 39) rotate(19) scale(0.88 0.88)">
+          <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#8aaa7e" stroke="#392d26" stroke-width="2.15"/>
+          <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+          <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+        </g>
+      </g>
+    </g>
+    <g id="koala_paw_left" inkscape:label="Paw left" transform="translate(116 288) rotate(34) scale(1 1)">
+      <path d="M-22 2 C-23 -11 -14 -25 0 -25 C15 -26 24 -11 23 0 C23 16 15 24 0 24 C-13 24 -21 17 -22 2Z" fill="#a6b1a6" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M-6 -23 Q-10 -18 -9 -14 M3 -24 Q0 -20 1 -15" fill="none" stroke="#392d26" stroke-width="1.52" opacity="0.9"/>
+      <path d="M-15 7 l1 4 M-10 10 l1 4 M-5 11 l1 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-18 8 Q-8 22 17 12 Q12 24 -4 22 Q-14 20 -18 8Z" fill="#392d26" stroke="none" opacity="0.12"/>
+    </g>
+    <g id="koala_paw_right" inkscape:label="Paw right" transform="translate(204 287) rotate(-33) scale(-1 1)">
+      <path d="M-22 2 C-23 -11 -14 -25 0 -25 C15 -26 24 -11 23 0 C23 16 15 24 0 24 C-13 24 -21 17 -22 2Z" fill="#a6b1a6" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M-6 -23 Q-10 -18 -9 -14 M3 -24 Q0 -20 1 -15" fill="none" stroke="#392d26" stroke-width="1.52" opacity="0.9"/>
+      <path d="M-15 7 l1 4 M-10 10 l1 4 M-5 11 l1 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-18 8 Q-8 22 17 12 Q12 24 -4 22 Q-14 20 -18 8Z" fill="#392d26" stroke="none" opacity="0.12"/>
+    </g>
+  </g>
+</svg>

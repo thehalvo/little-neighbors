@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Peach">
+  <title>Peach</title>
+  <g id="peach_snack" inkscape:label="Snack">
+    <path d="M57 42 Q64 22 54 12" fill="none" stroke="#392d26" stroke-width="8.5"/>
+    <path d="M57 42 Q64 22 54 12" fill="none" stroke="#865331" stroke-width="4.5" opacity="1"/>
+    <g transform="translate(61 32) rotate(63) scale(0.8 0.79)">
+      <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#8c9e57" stroke="#392d26" stroke-width="2"/>
+      <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+      <path d="M-3 -9 Q-14 -20 -3 -38 Q-7 -23 -3 -9Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+    </g>
+    <path d="M56 37 C32 14 5 43 16 70 C25 96 47 105 60 109 C78 102 101 93 105 64 C109 37 80 21 61 37Z" fill="#ed8d70" stroke="#392d26" stroke-width="2.5"/>
+    <path d="M27 81 Q56 106 89 56 Q102 47 97 69 Q89 92 60 104 Q40 99 27 81Z" fill="#cd5b4d" stroke="none" opacity="0.6"/>
+    <path d="M26 47 Q43 27 56 40 Q68 49 60 68 Q34 82 25 66 Q19 56 26 47Z" fill="#fab277" stroke="none" opacity="0.76"/>
+    <path d="M48 32 C66 40 70 62 55 78 M52 35 Q62 41 72 35" fill="none" stroke="#392d26" stroke-width="2.23"/>
+    <path d="M25 54 Q26 45 36 41" fill="none" stroke="#fff8e9" stroke-width="4" opacity="0.69"/>
+    <ellipse cx="25" cy="62" rx="2.3" ry="2.3" fill="#fff8e9" stroke="none" opacity="0.67"/>
+    <path d="M86.9 58.6l.4 .2M73.1 72.8l.3 -.7M54.6 45.4l.5 .1M56.9 76.1l.4 .2M45.9 60.4l.12 .1M38.5 48.6l.7 -.4M79.4 59.4l.12 .1M26.6 64.7l.4 .2M36.7 82.5l.12 .1M30.3 75.4l.3 -.7M42.6 60.7l.4 .2M62.9 74l.7 -.4M25.1 63.5l.7 -.4M69.6 85.6l.12 .1M53.9 42.3l.5 .1M61.7 51.2l.12 .1M71.7 82.7l.12 .1M48 55.1l.5 .1M77.1 57.2l.5 .1M45.6 51.3l.12 .1" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+    <path d="M40.9 81.5l.7 -.4M53.3 48.5l.3 -.7M83.9 57l.3 -.7M74.9 51.8l.12 .1M45.6 86.9l.7 -.4M35.9 58.5l.7 -.4M41.8 58l.3 -.7M37.7 66l.7 -.4M77.9 50.6l.5 .1M52.3 42.4l.3 -.7" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+  </g>
+</svg>

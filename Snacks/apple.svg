@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Apple">
+  <title>Apple</title>
+  <g id="apple_snack" inkscape:label="Snack">
+    <path d="M59 33 C28 10 7 38 17 71 C25 103 46 115 60 102 C78 114 99 99 105 62 C112 27 79 15 59 33Z" fill="#d7634c" stroke="#392d26" stroke-width="2.6"/>
+    <path d="M32 87 Q78 102 97 48 C106 80 84 115 60 100 Q43 109 32 87Z" fill="#b54436" stroke="none" opacity="0.64"/>
+    <path d="M60 39 Q59 19 47 11" fill="none" stroke="#392d26" stroke-width="8.3"/>
+    <path d="M60 39 Q59 19 47 11" fill="none" stroke="#865331" stroke-width="4.3" opacity="1"/>
+    <g transform="translate(60 28) rotate(65) scale(0.77 0.7)">
+      <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#8ba15c" stroke="#392d26" stroke-width="2"/>
+      <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+      <path d="M-3 -9 Q-14 -20 -3 -38 Q-7 -23 -3 -9Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+    </g>
+    <path d="M46 37 Q58 45 73 36" fill="none" stroke="#392d26" stroke-width="1.8"/>
+    <path d="M26 53 Q27 43 36 38" fill="none" stroke="#fff8e9" stroke-width="5" opacity="0.65"/>
+    <ellipse cx="26" cy="62" rx="2.6" ry="2.6" fill="#fff8e9" stroke="none" opacity="0.7"/>
+    <path d="M53.9 77.4l.4 .2M83 76.7l.5 .1M31 55.2l.3 -.7M82.4 72.1l.4 .2M61.5 88l.4 .2M65.7 59.6l.3 -.7M41.7 52.9l.4 .2M40.5 60.1l.3 -.7M91.1 75.2l.5 .1M37.5 77.7l.7 -.4M48.7 90.8l.3 -.7M81.1 80.3l.3 -.7M42 82.4l.4 .2M34.7 59.7l.12 .1M50.3 52l.5 .1M27.2 73.6l.5 .1M50.4 90.9l.3 -.7M76.7 75.3l.12 .1M81.1 51.7l.5 .1M52.7 63.4l.7 -.4M33.5 79.6l.3 -.7M80.7 60.8l.4 .2" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+    <path d="M62.4 47.6l.5 .1M48.9 81.5l.12 .1M39.3 59.3l.4 .2M82.6 61.6l.4 .2M87.2 76.4l.7 -.4M91.7 66.9l.5 .1M53.1 43.1l.5 .1M83.5 70.6l.3 -.7M41.1 55.9l.3 -.7M61.4 58.4l.3 -.7M33.2 83.5l.12 .1" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+  </g>
+</svg>

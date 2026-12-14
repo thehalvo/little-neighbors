@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Bamboo">
+  <title>Bamboo</title>
+  <g id="bamboo_snack" inkscape:label="Snack">
+    <path d="M27 103 L47 66 L68 33 L80 13" fill="none" stroke="#392d26" stroke-width="14"/>
+    <path d="M27 103 L47 66 L68 33 L80 13" fill="none" stroke="#a1aa59" stroke-width="10" opacity="1"/>
+    <path d="M-6 -8 L9 1 L5 6 L-9 -3Z" fill="#cad47c" stroke="#392d26" stroke-width="1.86" transform="translate(46 68)"/>
+    <path d="M-6 -8 L9 1 L5 6 L-9 -3Z" fill="#cad47c" stroke="#392d26" stroke-width="1.86" transform="translate(66 34)"/>
+    <g transform="translate(50 62) rotate(112) scale(0.67 1.11)">
+      <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#728b4b" stroke="#392d26" stroke-width="2"/>
+      <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+      <path d="M-3 -9 Q-14 -20 -3 -38 Q-7 -23 -3 -9Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+    </g>
+    <g transform="translate(49 63) rotate(-27) scale(0.77 1.06)">
+      <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#96ad57" stroke="#392d26" stroke-width="2"/>
+      <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+      <path d="M-3 -9 Q-14 -20 -3 -38 Q-7 -23 -3 -9Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+    </g>
+    <g transform="translate(67 35) rotate(87) scale(0.6 0.79)">
+      <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#7e984e" stroke="#392d26" stroke-width="2"/>
+      <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+    </g>
+    <path d="M29 91 l8 -15 M55 49 l5 -9" fill="none" stroke="#fff8e9" stroke-width="1.92" opacity="0.62"/>
+  </g>
+</svg>

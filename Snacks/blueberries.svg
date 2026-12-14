@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Blueberries">
+  <title>Blueberries</title>
+  <g id="blueberries_snack" inkscape:label="Snack">
+    <path d="M41 69 Q50 45 71 20" fill="none" stroke="#392d26" stroke-width="7.4"/>
+    <path d="M41 69 Q50 45 71 20" fill="none" stroke="#865331" stroke-width="3.4" opacity="1"/>
+    <g transform="translate(61 30) rotate(-71) scale(0.9 0.83)">
+      <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#789454" stroke="#392d26" stroke-width="2"/>
+      <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+      <path d="M-3 -9 Q-14 -20 -3 -38 Q-7 -23 -3 -9Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+    </g>
+    <g transform="translate(61 32) rotate(55) scale(0.97 0.79)">
+      <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#8c9950" stroke="#392d26" stroke-width="2"/>
+      <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+    </g>
+    <g transform="translate(49 58) rotate(-42) scale(1.12 1.12)">
+      <ellipse cx="0" cy="0" rx="25" ry="24" fill="#8585ae" stroke="#392d26" stroke-width="2.5"/>
+      <path d="M-14 15 Q10 27 21 -6 Q24 11 9 19 Q-5 26 -14 15Z" fill="#392d26" stroke="none" opacity="0.22"/>
+      <path d="M-5 -8 L-11 -15 L-2 -14 L3 -19 L7 -12 L15 -10 L8 -6 L6 0 L0 -5 L-8 -2Z" fill="#48445d" stroke="#392d26" stroke-width="1.42"/>
+      <path d="M-19 3 Q-17 -4 -14 -5" fill="none" stroke="#fff8e9" stroke-width="3" opacity="0.62"/>
+      <ellipse cx="-17" cy="9" rx="1.4" ry="1.4" fill="#fff8e9" stroke="none" opacity="0.7"/>
+    </g>
+    <g transform="translate(81 60) rotate(25)">
+      <ellipse cx="0" cy="0" rx="25" ry="24" fill="#72749e" stroke="#392d26" stroke-width="2.5"/>
+      <path d="M-14 15 Q10 27 21 -6 Q24 11 9 19 Q-5 26 -14 15Z" fill="#392d26" stroke="none" opacity="0.22"/>
+      <path d="M-5 -8 L-11 -15 L-2 -14 L3 -19 L7 -12 L15 -10 L8 -6 L6 0 L0 -5 L-8 -2Z" fill="#48445d" stroke="#392d26" stroke-width="1.42"/>
+      <path d="M-19 3 Q-17 -4 -14 -5" fill="none" stroke="#fff8e9" stroke-width="3" opacity="0.62"/>
+      <ellipse cx="-17" cy="9" rx="1.4" ry="1.4" fill="#fff8e9" stroke="none" opacity="0.7"/>
+    </g>
+    <g transform="translate(58 85) rotate(68)">
+      <ellipse cx="0" cy="0" rx="25" ry="24" fill="#8584ad" stroke="#392d26" stroke-width="2.5"/>
+      <path d="M-14 15 Q10 27 21 -6 Q24 11 9 19 Q-5 26 -14 15Z" fill="#392d26" stroke="none" opacity="0.22"/>
+      <path d="M-5 -8 L-11 -15 L-2 -14 L3 -19 L7 -12 L15 -10 L8 -6 L6 0 L0 -5 L-8 -2Z" fill="#48445d" stroke="#392d26" stroke-width="1.42"/>
+      <path d="M-19 3 Q-17 -4 -14 -5" fill="none" stroke="#fff8e9" stroke-width="3" opacity="0.62"/>
+      <ellipse cx="-17" cy="9" rx="1.4" ry="1.4" fill="#fff8e9" stroke="none" opacity="0.7"/>
+    </g>
+  </g>
+</svg>

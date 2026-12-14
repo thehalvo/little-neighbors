@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4eee1">
+  <title>Little Neighbors</title>
+  <link rel="stylesheet" href="Web/gallery.css">
+  <script defer src="Web/art.js"></script>
+  <script defer src="Web/neighbors.js"></script>
+  <script defer src="Web/gallery.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 62 63" width="59" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M29 34Q24 8 53 6Q54 24 29 34Z" fill="#94a07f"/>
+        <path d="M29 33Q33 24 47 12M40 18l1-5m-4 9 7-1" stroke-width="1.4"/>
+        <path d="M25 33Q7 28 7 13Q21 9 25 33Z" fill="#c2bf8b"/>
+        <path d="M26 34L12 17" stroke-width="1.4"/>
+        <g transform="rotate(28 33 43)">
+          <path d="M31 33Q29 24 34 18l3 2-3 12Z" fill="#986540"/>
+          <path d="M19 39Q16 55 33 61Q50 52 46 39Z" fill="#d89a58"/>
+          <path d="M21 38Q20 51 33 57" stroke="#ffe3ab" stroke-width="3"/>
+          <path d="M16 40C14 26 50 25 49 40Q49 45 33 44Q15 45 16 40Z" fill="#a17551"/>
+          <path d="M20 34l6 6m0-9 9 10m-2-10 7 9m0-7 5 5M26 32l-6 8m16-9-10 10m17-8-8 9" stroke-width="1.3" opacity=".76"/>
+        </g>
+        <path d="M53 30l5-2m-4 8 5 1M6 47l6-2M7 38l5 1"/>
+      </svg>
+      <div>
+        <h1>Little Neighbors</h1>
+        <p>A sketchbook of hungry friends.</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button type="button" id="feed" class="paper-button">
+        <img src="Snacks/cookie.svg" width="27" height="27" alt="">
+        Feed everyone
+      </button>
+      <button type="button" id="pause" class="paper-button" aria-label="Pause motion" aria-pressed="false" title="Pause motion">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path class="pause" d="M6 5Q7 4 9.5 5V19Q7 20 6 19ZM14 5Q16 4 17.5 5L18 19Q16 20 14 19Z"/>
+          <path class="play" d="M6 4Q6 2 8 3L21 11Q22 12 21 13L8 21Q6 22 6 20Z"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main aria-label="Animal portraits">
+    <div id="cast"></div>
+    <noscript>
+      <p>Turn on JavaScript to feed the animals, or <a href="Collection.svg">open the artwork</a>.</p>
+      <img src="Collection.svg" alt="The collection of 18 animals with their snacks">
+    </noscript>
+  </main>
+  <footer>
+    <p id="status" role="status" aria-live="polite">Pick a friend to give them their favorite snack.</p>
+    <div class="controls">
+      <div id="modes" class="control-group" role="group" aria-label="When you pick a friend">
+        <button type="button" data-mode="treat" aria-pressed="true">
+          <img src="Snacks/carrot.svg" width="21" height="21" alt="">Treat
+        </button>
+        <button type="button" data-mode="pet" aria-pressed="false">Pet</button>
+        <button type="button" data-mode="boop" aria-pressed="false">Boop</button>
+        <button type="button" data-mode="turn" aria-pressed="false">Turn</button>
+      </div>
+      <div id="events" class="control-group" role="group" aria-label="For the whole group">
+        <button type="button" data-event="wave">Wave</button>
+        <button type="button" data-event="butterfly">
+          <svg width="22" height="20" viewBox="0 0 44 40" fill="#e1af63" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+            <path d="M21 24C-10 15 6-13 21 16C35-12 54 13 23 24C47 40 15 43 22 24C18 45-3 30 21 24Z"/>
+            <path d="M22 26V15L17 9M22 16l4-7" fill="none"/>
+          </svg>Butterfly
+        </button>
+        <button type="button" data-event="yawn">Yawn</button>
+        <button type="button" data-event="sneeze">Sneeze</button>
+        <button type="button" data-event="gossip">Gossip</button>
+        <button type="button" data-event="shuffle">Shuffle</button>
+      </div>
+    </div>
+  </footer>
+  <svg id="butterfly" viewBox="0 0 70 60" fill="none" stroke="#45382d" stroke-width="1.65" stroke-linecap="round" aria-hidden="true" hidden>
+    <g class="wings" fill="#d89543">
+      <path d="M35 35 C6 40 -3 9 8 6 Q24 -1 35 29 Q46 -1 62 6 C73 9 64 40 35 35Z"/>
+      <path d="M35 34 C-5 24 15 69 35 37 C55 69 75 24 35 34Z" fill="#edbd65"/>
+      <path d="M8 10Q15 27 35 33Q55 27 62 10M18 43l13-8m9 0 14 9" opacity=".52"/>
+      <circle cx="16" cy="13" r="3" fill="#fff1cc"/>
+      <circle cx="54" cy="13" r="3" fill="#fff1cc"/>
+    </g>
+    <path d="M28 14Q35 19 35 31Q35 18 42 13"/>
+    <ellipse cx="35" cy="33" rx="2.6" ry="11" fill="#45382d"/>
+  </svg>
+</body>
+</html>

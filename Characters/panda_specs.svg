@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="8 28 304 304" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Dumpling the panda">
+  <title>Dumpling the panda</title>
+  <g id="panda_specs_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#f6eed8" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M86 303 Q94 293 111 285 L130 280 Q135 295 126 308 Q103 307 86 303Z" fill="#414038" stroke="none"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M86 303 Q94 293 111 285 L130 280 Q135 295 126 308 Q103 307 86 303Z" fill="#414038" stroke="none"/>
+    </g>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="panda_specs_head" inkscape:label="Head">
+    <g id="panda_specs_head_shape" inkscape:label="Head shape">
+      <path d="M60 197 C60 141 99 102 158 102 C220 98 258 143 260 198 C264 248 210 290 163 291 C115 295 57 257 60 197Z" fill="#f6eed8" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M105 268 Q159 292 213 268 Q165 309 105 268Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="panda_specs_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M178 188.6l.12 .1M206.5 160.8l.12 .1M208.4 233.2l.3 -.7M174.1 181.8l.4 .2M205.8 162.6l.5 .1M191.8 204.5l.4 .2M233.9 193.3l.12 .1M185.4 132.9l.7 -.4M87 166.9l.12 .1M106.5 245l.12 .1M155.5 169.5l.12 .1M121.4 204.2l.12 .1M180.8 214l.4 .2M122 208.9l.12 .1M135.6 224.8l.12 .1M199.4 191.7l.5 .1M144 217.9l.4 .2M193.8 187.4l.3 -.7M145.4 182.6l.3 -.7M196.9 122.4l.12 .1M179.5 193.8l.3 -.7M114.5 223.6l.4 .2M100.8 214.9l.4 .2M145.1 265.1l.3 -.7M205.6 201.8l.3 -.7M132 205.8l.3 -.7M145.5 123.6l.3 -.7M146.1 134.4l.4 .2M131.1 172.1l.12 .1M176.5 170l.12 .1M108.2 160.9l.5 .1M171.2 222.4l.4 .2M111 255.1l.3 -.7M138.7 166.2l.5 .1M206 215.1l.4 .2M188.3 135.4l.7 -.4M97.4 239.6l.5 .1M192 182l.5 .1M181.8 194.8l.3 -.7M108.6 204.4l.4 .2M151.1 201.9l.7 -.4M104 237.7l.12 .1M138.4 137.8l.4 .2M128.5 132.9l.3 -.7M144.9 136.3l.4 .2M99.9 228.9l.3 -.7M172.3 117.1l.3 -.7M165.2 244.9l.12 .1M222.2 196.8l.5 .1M161.9 218.1l.3 -.7M201.8 181.9l.4 .2M134.2 255.1l.3 -.7M133.8 256.6l.12 .1M237 201.6l.3 -.7M214.3 139l.5 .1M199 230.8l.5 .1M177.4 219l.7 -.4M112.6 143.8l.12 .1M133.9 171.3l.12 .1M143.5 135.2l.3 -.7M181.9 230.7l.4 .2M113.1 170.3l.5 .1M219.3 231.5l.4 .2M217.4 228.3l.7 -.4M162.1 179.7l.4 .2M189.4 166.8l.5 .1M188.4 156.9l.3 -.7M143.5 173.2l.7 -.4M185.8 208.9l.12 .1M134.2 249.7l.4 .2M152.5 261.8l.5 .1M172.1 254.2l.3 -.7M110.2 140.1l.5 .1M137.2 121.5l.7 -.4M168.9 235.9l.5 .1M132.6 122.1l.5 .1M90.3 214.2l.5 .1M208 212.4l.12 .1" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M178.6 154.1l.3 -.7M169.7 245.7l.12 .1M110.4 180.5l.5 .1M117.1 207.7l.3 -.7M140.3 240.1l.4 .2M203.1 196.6l.7 -.4M106.4 227l.7 -.4M212.8 163.6l.3 -.7M124 232.3l.4 .2M120.2 227.1l.7 -.4M194.8 165.2l.5 .1M174.3 197.9l.7 -.4M155.5 223.5l.3 -.7M89.6 157.2l.4 .2M189.8 186.3l.4 .2M198 259l.7 -.4M236 215l.7 -.4M186.8 195.3l.4 .2M95.1 178.5l.4 .2M215.6 157.9l.3 -.7M177.1 253.3l.5 .1M135.5 207.3l.4 .2M202.7 187.1l.12 .1M204.6 221.7l.5 .1M188.4 252l.12 .1M154.7 116.6l.7 -.4M227.4 163.9l.4 .2M187.4 201l.7 -.4M89.8 209.7l.4 .2M101.3 156l.7 -.4M132.9 227.8l.4 .2M134.9 180.6l.7 -.4M168.8 217.1l.5 .1M155.3 227.2l.7 -.4M155.3 229.3l.12 .1M136.3 168.3l.7 -.4M151.9 206.6l.12 .1M138.1 168.8l.7 -.4M125.8 180.8l.12 .1" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="panda_specs_ear_left" inkscape:label="Ear left" transform="translate(79 130) rotate(-32) scale(1 1)">
+      <ellipse cx="0" cy="0" rx="30" ry="34" fill="#3a3933" stroke="#392d26" stroke-width="2.16"/>
+      <ellipse cx="0" cy="-1" rx="18" ry="22" fill="#58534a" stroke="#392d26" stroke-width="1.33"/>
+      <path d="M-20 13 l2 4 M-15 21 l1 3 M19 -16 l-3 -5" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-14 -12 Q-13 -18 -4 -20" fill="none" stroke="#fff8e9" stroke-width="1.2" opacity="0.4"/>
+    </g>
+    <g id="panda_specs_ear_right" inkscape:label="Ear right" transform="translate(240 125) rotate(-33) scale(-1 1)">
+      <ellipse cx="0" cy="0" rx="30" ry="34" fill="#3a3933" stroke="#392d26" stroke-width="2.16"/>
+      <ellipse cx="0" cy="-1" rx="18" ry="22" fill="#58534a" stroke="#392d26" stroke-width="1.33"/>
+      <path d="M-20 13 l2 4 M-15 21 l1 3 M19 -16 l-3 -5" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-14 -12 Q-13 -18 -4 -20" fill="none" stroke="#fff8e9" stroke-width="1.2" opacity="0.4"/>
+    </g>
+    <g id="panda_specs_face" inkscape:label="Face">
+      <g id="panda_specs_coat_markings" inkscape:label="Coat markings">
+        <path d="M87 198 C88 177 110 154 127 161 C148 168 153 211 139 221 C115 239 84 223 87 198Z" fill="#403f36" stroke="none"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M87 198 C88 177 110 154 127 161 C148 168 153 211 139 221 C115 239 84 223 87 198Z" fill="#403f36" stroke="none"/>
+        </g>
+        <path d="M98 185 l6 -7 M101 188 l5 -7 M110 219 l6 2 M115 174 l6 -1" fill="none" stroke="#fff8e9" stroke-width="1.22" opacity="0.28"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M98 185 l6 -7 M101 188 l5 -7 M110 219 l6 2 M115 174 l6 -1" fill="none" stroke="#fff8e9" stroke-width="1.22" opacity="0.28"/>
+        </g>
+        <path d="M75 183 l3 -6 M80 181 l2 -4 M82 235 l5 4 M90 235 l4 4 M90 229 l3 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M75 183 l3 -6 M80 181 l2 -4 M82 235 l5 4 M90 235 l4 4 M90 229 l3 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        </g>
+      </g>
+      <g id="panda_specs_blush" inkscape:label="Blush">
+        <ellipse cx="105" cy="232" rx="14" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 105 232)" opacity="0.46"/>
+        <ellipse cx="108" cy="230" rx="11" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 108 230)" opacity="0.22"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="105" cy="232" rx="14" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 105 232)" opacity="0.46"/>
+          <ellipse cx="108" cy="230" rx="11" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 108 230)" opacity="0.22"/>
+        </g>
+      </g>
+      <g id="panda_specs_eye_left" inkscape:label="Eye left" transform="translate(119 195) rotate(2)">
+        <ellipse cx="0" cy="0" rx="11.5" ry="12.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(-4 0 0)"/>
+        <path d="M-11.5 -1 Q-7.13 -17.5 0 -12.5 Q11.5 -11.0 11.5 0 Q0 -19.5 -11.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="panda_specs_pupil_left" inkscape:label="Pupil left" transform="translate(2.05 0.64)">
+          <ellipse cx="0" cy="0" rx="7.06" ry="8.83" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.79" ry="7.06" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.4" cy="-4.24" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.12" cy="4.06" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-12.15 -1 C-10.12 -16.25 7.13 -17.75 12.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="panda_specs_eye_right" inkscape:label="Eye right" transform="translate(201 194) rotate(-2)">
+        <ellipse cx="0" cy="0" rx="11.5" ry="12.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(4 0 0)"/>
+        <path d="M-11.5 -1 Q-7.13 -17.5 0 -12.5 Q11.5 -11.0 11.5 0 Q0 -19.5 -11.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="panda_specs_pupil_right" inkscape:label="Pupil right" transform="translate(-2.05 0.64)">
+          <ellipse cx="0" cy="0" rx="7.06" ry="8.83" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.79" ry="7.06" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.4" cy="-4.24" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.12" cy="4.06" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-12.15 -1 C-10.12 -16.25 7.13 -17.75 12.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="panda_specs_spectacles" inkscape:label="Spectacles">
+        <ellipse cx="119" cy="195" rx="32" ry="32" fill="none" stroke="#ad874f" stroke-width="4.3"/>
+        <ellipse cx="119" cy="195" rx="34" ry="34" fill="none" stroke="#392d26" stroke-width="1.3"/>
+        <ellipse cx="119" cy="195" rx="30" ry="30" fill="none" stroke="#392d26" stroke-width="1.2"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="119" cy="195" rx="32" ry="32" fill="none" stroke="#ad874f" stroke-width="4.3"/>
+          <ellipse cx="119" cy="195" rx="34" ry="34" fill="none" stroke="#392d26" stroke-width="1.3"/>
+          <ellipse cx="119" cy="195" rx="30" ry="30" fill="none" stroke="#392d26" stroke-width="1.2"/>
+        </g>
+        <path d="M85 189 L70 177" fill="none" stroke="#392d26" stroke-width="3.43"/>
+        <path d="M85 189 L70 177" fill="none" stroke="#cd9f5b" stroke-width="1.45" opacity="1"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M85 189 L70 177" fill="none" stroke="#392d26" stroke-width="3.43"/>
+          <path d="M85 189 L70 177" fill="none" stroke="#cd9f5b" stroke-width="1.45" opacity="1"/>
+        </g>
+        <path d="M153 194 Q160 188 167 194" fill="none" stroke="#392d26" stroke-width="4.5"/>
+        <path d="M153 194 Q160 188 167 194" fill="none" stroke="#cd9f5b" stroke-width="2" opacity="1"/>
+        <path d="M96 188 Q98 179 108 174 M101 190 l3 -5" fill="none" stroke="#fff8e9" stroke-width="1.85" opacity="0.64"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M96 188 Q98 179 108 174 M101 190 l3 -5" fill="none" stroke="#fff8e9" stroke-width="1.85" opacity="0.64"/>
+        </g>
+      </g>
+      <g id="panda_specs_snout" inkscape:label="Snout">
+        <g id="panda_specs_muzzle" inkscape:label="Muzzle" transform="translate(160 241) scale(1.04 1)">
+          <path d="M0 -16 C-13 -23 -40 -17 -42 0 C-44 20 -14 26 0 15 C14 26 44 20 42 0 C40 -17 13 -23 0 -16Z" fill="#faf3e2" stroke="#392d26" stroke-width="1.37"/>
+        </g>
+        <g id="panda_specs_smile" inkscape:label="Smile" transform="translate(160 244)">
+          <path d="M0 -8 Q-1 -4 0 0 M-15 -1 C-12 6 -4 7 0 0 C4 7 12 5 15 -2" fill="none" stroke="#392d26" stroke-width="1.75"/>
+        </g>
+        <g id="panda_specs_nose" inkscape:label="Nose" transform="translate(160 227) scale(0.87 0.91)">
+          <path d="M-15 -1 C-15 -8 -6 -12 1 -12 C9 -12 16 -8 15 -1 C14 6 5 10 0 10 C-5 10 -15 5 -15 -1Z" fill="#302923" stroke="#392d26" stroke-width="1.58"/>
+          <path d="M-10 -4 Q-8 -9 1 -8 Q3 -7 -2 -6 Q-6 -6 -10 -4Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+          <ellipse cx="5" cy="-6" rx="1" ry="1" fill="#fff8e9" stroke="none" opacity="0.38"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

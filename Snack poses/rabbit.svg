@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="-8 -5 336 336" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Clover the rabbit with carrot">
+  <title>Clover the rabbit with carrot</title>
+  <g id="rabbit_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#eee5d5" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="rabbit_head" inkscape:label="Head">
+    <g id="rabbit_head_shape" inkscape:label="Head shape">
+      <path d="M78 204 C78 150 108 107 160 107 C215 103 244 150 243 205 C251 253 197 286 161 287 C126 290 70 257 78 204Z" fill="#eee5d5" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M105 264 Q159 288 213 264 Q165 305 105 264Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="rabbit_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M195.8 179l.7 -.4M146.2 254.8l.12 .1M223.5 192.3l.7 -.4M231.5 214.9l.7 -.4M145.4 194.5l.12 .1M215.5 207.5l.4 .2M112.1 174.6l.4 .2M141.1 132.3l.4 .2M121.1 230.6l.4 .2M115.8 199.8l.4 .2M184.9 141.7l.12 .1M155.5 141.2l.4 .2M174.4 181.2l.7 -.4M90.8 159.9l.7 -.4M89.4 212l.3 -.7M140.3 117.4l.7 -.4M121.9 249.1l.3 -.7M88.5 191.2l.3 -.7M182.4 185.6l.4 .2M191 165.1l.5 .1M143.3 231.3l.4 .2M180.1 123.6l.7 -.4M229.7 172.9l.5 .1M172.3 150.4l.12 .1M148 232.2l.3 -.7M159.9 225.9l.7 -.4M175 164.4l.7 -.4M186.1 172.9l.4 .2M179.3 244.6l.12 .1M203.9 130.7l.3 -.7M150.9 213.8l.12 .1M111.5 179l.7 -.4M157.8 220.2l.7 -.4M175.7 158.9l.5 .1M97.8 155.6l.12 .1M100.1 181.9l.12 .1M182.2 196.7l.12 .1M146.8 225.1l.7 -.4M169.3 123l.5 .1M156.7 195.4l.3 -.7M102.4 180.7l.7 -.4M210.6 205.6l.4 .2M155.7 159.1l.3 -.7M117.4 230.2l.7 -.4M180.8 145.8l.4 .2M181.5 159.6l.5 .1M171.6 114.4l.3 -.7M137.9 151l.7 -.4M93.3 208.9l.5 .1M193.8 213.9l.7 -.4M190.7 199.4l.4 .2M129.6 248l.12 .1M139.5 180.7l.12 .1M203.9 131.4l.5 .1M177.3 115.7l.7 -.4M159.9 196.8l.3 -.7M159.6 157.6l.3 -.7M137.2 191.4l.5 .1M145.6 196.8l.12 .1M168.3 240l.5 .1M166.8 229.6l.4 .2M164.8 147.2l.3 -.7M108.5 213.8l.12 .1M127.2 154.4l.12 .1M136.4 211.4l.5 .1M165.2 190.8l.5 .1M108.5 213.3l.4 .2M153 235l.3 -.7M112.5 164.8l.7 -.4M177.6 231.2l.3 -.7M187.3 260.4l.12 .1M148 161.4l.4 .2M226.9 199.2l.3 -.7M108.4 207.1l.7 -.4M138.6 140.4l.12 .1M113.8 196.5l.7 -.4M104.3 195.3l.3 -.7M200.7 256.3l.7 -.4" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M127.1 123.3l.12 .1M128.5 131.9l.7 -.4M164 221.5l.3 -.7M135 129.5l.12 .1M176 155.5l.7 -.4M153.5 131.5l.5 .1M106 231.8l.4 .2M225.5 215.3l.12 .1M168.7 220.1l.7 -.4M118.8 248.1l.7 -.4M194.2 146l.12 .1M102.2 221.8l.4 .2M164.5 178.9l.5 .1M118.3 248.1l.12 .1M105.3 235.9l.12 .1M185.3 198l.4 .2M177.9 206l.12 .1M169 198.7l.3 -.7M155.7 248.3l.7 -.4M192.7 172.7l.5 .1M192.9 154.5l.3 -.7M195 150.2l.3 -.7M128.9 180.3l.4 .2M218.3 235.6l.7 -.4M103.9 193.1l.3 -.7M211.8 210.7l.3 -.7M197.5 233.5l.12 .1M117.5 130.4l.4 .2M93.2 210.8l.5 .1M138.1 267.2l.4 .2M148.5 187.3l.3 -.7M86.8 182.9l.12 .1M208.2 227.6l.3 -.7M146.8 177.4l.5 .1M221.9 193.9l.12 .1M205.7 210.6l.5 .1M115 216.5l.12 .1M172 223.5l.4 .2M159.6 148.6l.4 .2" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="rabbit_ear_left" inkscape:label="Ear left" transform="translate(111 142) rotate(-4) scale(1 1)">
+      <path d="M-12 1 C-34 -25 -32 -119 -17 -133 C-1 -149 13 -102 14 -48 C17 -6 7 15 -12 1Z" fill="#eee5d5" stroke="#392d26" stroke-width="2.13"/>
+      <path d="M-7 -9 C-18 -30 -23 -98 -15 -113 C-6 -129 4 -72 4 -35 Q4 -2 -7 -9Z" fill="#d99f92" stroke="#392d26" stroke-width="1.37"/>
+      <path d="M-14 -108 Q-9 -113 -8 -92 L-6 -27 Q-16 -55 -14 -108Z" fill="#fff8e9" stroke="none" opacity="0.24"/>
+      <path d="M-17 -15 l2 3 M-14 -10 l2 3 M9 -25 l-.6 4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+    <g id="rabbit_ear_right" inkscape:label="Ear right" transform="translate(211 141) rotate(-12) scale(-1 1)">
+      <g transform="scale(1 .89)">
+        <path d="M-12 1 C-34 -25 -32 -119 -17 -133 C-1 -149 13 -102 14 -48 C17 -6 7 15 -12 1Z" fill="#eee5d5" stroke="#392d26" stroke-width="2.13"/>
+        <path d="M-7 -9 C-18 -30 -23 -98 -15 -113 C-6 -129 4 -72 4 -35 Q4 -2 -7 -9Z" fill="#d99f92" stroke="#392d26" stroke-width="1.37"/>
+        <path d="M-14 -108 Q-9 -113 -8 -92 L-6 -27 Q-16 -55 -14 -108Z" fill="#fff8e9" stroke="none" opacity="0.24"/>
+        <path d="M-17 -15 l2 3 M-14 -10 l2 3 M9 -25 l-.6 4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+    </g>
+    <g id="rabbit_face" inkscape:label="Face">
+      <g id="rabbit_coat_markings" inkscape:label="Coat markings">
+        <path d="M93 198 l2 -4 M97 198 l1 -3 M101 194 l1 -3 M103 164 l3 -3 M109 161 l4 -4 M113 163 l3 -3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M93 198 l2 -4 M97 198 l1 -3 M101 194 l1 -3 M103 164 l3 -3 M109 161 l4 -4 M113 163 l3 -3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        </g>
+        <path d="M119 257 Q111 223 138 224 Q139 213 160 210 Q184 214 185 227 Q206 229 200 257 Q188 277 161 281 Q130 278 119 257Z" fill="#fff8e9" stroke="none" opacity="0.57"/>
+      </g>
+      <g id="rabbit_blush" inkscape:label="Blush">
+        <ellipse cx="111" cy="213" rx="15" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 111 213)" opacity="0.46"/>
+        <ellipse cx="114" cy="211" rx="12" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 114 211)" opacity="0.22"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="111" cy="213" rx="15" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 111 213)" opacity="0.46"/>
+          <ellipse cx="114" cy="211" rx="12" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 114 211)" opacity="0.22"/>
+        </g>
+      </g>
+      <g id="rabbit_brow_left" inkscape:label="Brow left" transform="translate(127 163) rotate(-5) scale(1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="rabbit_lid_left" inkscape:label="Lid left" transform="translate(126 191) rotate(5) scale(0.95 1)">
+        <path d="M-11 -2 Q-1 6 11 -3 Q9 2 6 3 Q-3 10 -11 -2Z" fill="#302923" stroke="none"/>
+        <path d="M-11 -2 Q0 6 11 -3" fill="none" stroke="#392d26" stroke-width="1.62"/>
+      </g>
+      <g id="rabbit_brow_right" inkscape:label="Brow right" transform="translate(193 162) rotate(1) scale(-1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="rabbit_lid_right" inkscape:label="Lid right" transform="translate(194 190) rotate(-5) scale(0.95 1)">
+        <path d="M-11 -2 Q-1 6 11 -3 Q9 2 6 3 Q-3 10 -11 -2Z" fill="#302923" stroke="none"/>
+        <path d="M-11 -2 Q0 6 11 -3" fill="none" stroke="#392d26" stroke-width="1.62"/>
+      </g>
+      <g id="rabbit_snout" inkscape:label="Snout">
+        <g id="rabbit_muzzle" inkscape:label="Muzzle" transform="translate(160 233) scale(0.8 0.9)">
+          <path d="M0 -16 C-13 -23 -40 -17 -42 0 C-44 20 -14 26 0 15 C14 26 44 20 42 0 C40 -17 13 -23 0 -16Z" fill="#f8f1e5" stroke="#392d26" stroke-width="1.37"/>
+        </g>
+        <g id="rabbit_smile" inkscape:label="Smile" transform="translate(160 237)">
+          <path d="M-8 2 L-7 14 Q-5 17 6 15 L8 1Z" fill="#fffdf1" stroke="#392d26" stroke-width="1.3"/>
+          <path d="M0 4 V15" fill="none" stroke="#392d26" stroke-width="1"/>
+          <path d="M0 -8 Q-1 -4 0 0 M-15 -1 C-12 6 -4 7 0 0 C4 7 12 5 15 -2" fill="none" stroke="#392d26" stroke-width="1.75"/>
+        </g>
+        <g id="rabbit_nose" inkscape:label="Nose" transform="translate(160 220) scale(0.73 0.77)">
+          <path d="M-15 -1 C-15 -8 -6 -12 1 -12 C9 -12 16 -8 15 -1 C14 6 5 10 0 10 C-5 10 -15 5 -15 -1Z" fill="#9f635f" stroke="#392d26" stroke-width="1.58"/>
+          <path d="M-10 -4 Q-8 -9 1 -8 Q3 -7 -2 -6 Q-6 -6 -10 -4Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+          <ellipse cx="5" cy="-6" rx="1" ry="1" fill="#fff8e9" stroke="none" opacity="0.38"/>
+        </g>
+        <g id="rabbit_whiskers" inkscape:label="Whiskers">
+          <g transform="translate(149 233) scale(0.93 0.93)">
+            <path d="M-17 -5 Q-45 -17 -76 -14 M-18 0 Q-55 -4 -81 3 M-17 5 Q-48 8 -74 18" fill="none" stroke="#46362b" stroke-width="1.12" opacity="0.86"/>
+            <ellipse cx="-11" cy="-6" rx="1.3" ry="1.3" fill="#392d26" stroke="none" opacity="0.7"/>
+            <ellipse cx="-9" cy="1" rx="1.1" ry="1.1" fill="#392d26" stroke="none" opacity="0.7"/>
+            <ellipse cx="-15" cy="4" rx="1.2" ry="1.2" fill="#392d26" stroke="none" opacity="0.8"/>
+          </g>
+          <g transform="translate(320 0) scale(-1 1)">
+            <g transform="translate(149 233) scale(0.93 0.93)">
+              <path d="M-17 -5 Q-45 -17 -76 -14 M-18 0 Q-55 -4 -81 3 M-17 5 Q-48 8 -74 18" fill="none" stroke="#46362b" stroke-width="1.12" opacity="0.86"/>
+              <ellipse cx="-11" cy="-6" rx="1.3" ry="1.3" fill="#392d26" stroke="none" opacity="0.7"/>
+              <ellipse cx="-9" cy="1" rx="1.1" ry="1.1" fill="#392d26" stroke="none" opacity="0.7"/>
+              <ellipse cx="-15" cy="4" rx="1.2" ry="1.2" fill="#392d26" stroke="none" opacity="0.8"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="rabbit_holding" inkscape:label="Holding">
+    <g id="rabbit_treat" inkscape:label="Treat" transform="translate(160 280) scale(0.78 0.78) translate(-60 -60)">
+      <g id="rabbit_snack" inkscape:label="Snack">
+        <g transform="translate(78 43) rotate(-3) scale(0.57 0.74)">
+          <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#799444" stroke="#392d26" stroke-width="2"/>
+          <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+        </g>
+        <g transform="translate(77 42) rotate(39) scale(0.6 0.68)">
+          <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#91a551" stroke="#392d26" stroke-width="2"/>
+          <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+        </g>
+        <g transform="translate(76 44) rotate(83) scale(0.57 0.7)">
+          <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#759149" stroke="#392d26" stroke-width="2"/>
+          <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+        </g>
+        <path d="M15 107 Q12 103 28 68 C43 39 53 20 76 37 Q100 56 60 81 Q24 109 15 107Z" fill="#eb873c" stroke="#392d26" stroke-width="2.47"/>
+        <path d="M22 102 Q67 68 79 44 Q90 59 64 75 Q42 93 22 102Z" fill="#d15e32" stroke="none" opacity="0.6"/>
+        <path d="M50 37 l7 8 M38 51 l10 8 M29 69 l5 4 M66 75 l-8 -7 M44 90 l-5 -4" fill="none" stroke="#392d26" stroke-width="2"/>
+        <path d="M43 55 Q50 42 61 40" fill="none" stroke="#fff8e9" stroke-width="3.25" opacity="0.6"/>
+        <ellipse cx="38" cy="66" rx="2" ry="2" fill="#fff8e9" stroke="none" opacity="0.57"/>
+      </g>
+    </g>
+    <g id="rabbit_paw_left" inkscape:label="Paw left" transform="translate(116 288) rotate(34) scale(1 1)">
+      <path d="M-22 2 C-23 -11 -14 -25 0 -25 C15 -26 24 -11 23 0 C23 16 15 24 0 24 C-13 24 -21 17 -22 2Z" fill="#eee5d5" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M-6 -23 Q-10 -18 -9 -14 M3 -24 Q0 -20 1 -15" fill="none" stroke="#392d26" stroke-width="1.52" opacity="0.9"/>
+      <path d="M-15 7 l1 4 M-10 10 l1 4 M-5 11 l1 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-18 8 Q-8 22 17 12 Q12 24 -4 22 Q-14 20 -18 8Z" fill="#392d26" stroke="none" opacity="0.12"/>
+    </g>
+    <g id="rabbit_paw_right" inkscape:label="Paw right" transform="translate(204 287) rotate(-33) scale(-1 1)">
+      <path d="M-22 2 C-23 -11 -14 -25 0 -25 C15 -26 24 -11 23 0 C23 16 15 24 0 24 C-13 24 -21 17 -22 2Z" fill="#eee5d5" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M-6 -23 Q-10 -18 -9 -14 M3 -24 Q0 -20 1 -15" fill="none" stroke="#392d26" stroke-width="1.52" opacity="0.9"/>
+      <path d="M-15 7 l1 4 M-10 10 l1 4 M-5 11 l1 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-18 8 Q-8 22 17 12 Q12 24 -4 22 Q-14 20 -18 8Z" fill="#392d26" stroke="none" opacity="0.12"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Clover">
+  <title>Clover</title>
+  <g id="clover_snack" inkscape:label="Snack">
+    <path d="M47 106 Q65 85 59 54" fill="none" stroke="#392d26" stroke-width="8"/>
+    <path d="M47 106 Q65 85 59 54" fill="none" stroke="#778049" stroke-width="4" opacity="1"/>
+    <g transform="translate(60 56) rotate(-96) scale(0.97 0.97)">
+      <path d="M0 5 C-40 -12 -24 -55 -3 -41 Q9 -56 20 -43 Q35 -20 0 5Z" fill="#829951" stroke="#392d26" stroke-width="2.25"/>
+      <path d="M0 3 Q-3 -11 -2 -32 M-19 -23 L-1 -11 L18 -26" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.7"/>
+      <path d="M-18 -28 Q-18 -38 -10 -37" fill="none" stroke="#fff8e9" stroke-width="2.8" opacity="0.52"/>
+    </g>
+    <g transform="translate(60 56) rotate(103) scale(0.97 0.97)">
+      <path d="M0 5 C-40 -12 -24 -55 -3 -41 Q9 -56 20 -43 Q35 -20 0 5Z" fill="#9fb35c" stroke="#392d26" stroke-width="2.25"/>
+      <path d="M0 3 Q-3 -11 -2 -32 M-19 -23 L-1 -11 L18 -26" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.7"/>
+      <path d="M-18 -28 Q-18 -38 -10 -37" fill="none" stroke="#fff8e9" stroke-width="2.8" opacity="0.52"/>
+    </g>
+    <g transform="translate(60 56) rotate(7) scale(0.97 0.97)">
+      <path d="M0 5 C-40 -12 -24 -55 -3 -41 Q9 -56 20 -43 Q35 -20 0 5Z" fill="#95ad58" stroke="#392d26" stroke-width="2.25"/>
+      <path d="M0 3 Q-3 -11 -2 -32 M-19 -23 L-1 -11 L18 -26" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.7"/>
+      <path d="M-18 -28 Q-18 -38 -10 -37" fill="none" stroke="#fff8e9" stroke-width="2.8" opacity="0.52"/>
+    </g>
+  </g>
+</svg>

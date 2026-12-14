@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Little blue fish">
+  <title>Little blue fish</title>
+  <g id="fish_snack" inkscape:label="Snack">
+    <g transform="rotate(13 60 60)">
+      <path d="M47 39 Q55 17 73 22 L71 41Z" fill="#6a9eab" stroke="#392d26" stroke-width="2.24"/>
+      <path d="M55 80 Q65 101 77 93 L74 76Z" fill="#6d9fab" stroke="#392d26" stroke-width="2.22"/>
+      <path d="M10 57 C20 38 52 23 86 50 Q103 33 113 37 Q112 48 104 59 Q113 71 111 84 Q98 82 86 69 C66 93 21 90 10 62Z" fill="#81b3bf" stroke="#392d26" stroke-width="2.6"/>
+      <path d="M13 61 Q44 75 83 64 C65 86 30 92 13 61Z" fill="#ccded7" stroke="none"/>
+      <path d="M39 37 Q54 59 38 81 M90 56 l16 -11 M91 63 l15 12 M12 63 Q21 66 23 62" fill="none" stroke="#392d26" stroke-width="1.92"/>
+      <ellipse cx="29" cy="53" rx="5.3" ry="5.3" fill="#392d26" stroke="none"/>
+      <ellipse cx="27" cy="51" rx="1.8" ry="1.8" fill="#fff8e9" stroke="none"/>
+      <path d="M49 59 Q59 48 69 54 Q63 67 49 59Z" fill="#6296aa" stroke="#392d26" stroke-width="1.67"/>
+      <path d="M56 42 q6 5 -2 7 M67 44 q5 3 0 5 M74 51 q7 6 0 10 M72 64 q6 5 -2 8 M57 68 q5 3 -1 7" fill="none" stroke="#392d26" stroke-width="1.52" opacity="0.76"/>
+      <path d="M22 49 l9 -6 M97 53 l6 -4" fill="none" stroke="#fff8e9" stroke-width="2" opacity="0.69"/>
+    </g>
+  </g>
+</svg>

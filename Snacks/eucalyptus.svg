@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Eucalyptus">
+  <title>Eucalyptus</title>
+  <g id="eucalyptus_snack" inkscape:label="Snack">
+    <path d="M23 107 Q62 69 77 25" fill="none" stroke="#392d26" stroke-width="7.2"/>
+    <path d="M23 107 Q62 69 77 25" fill="none" stroke="#848253" stroke-width="3.2" opacity="1"/>
+    <g transform="translate(47 80) rotate(-28)">
+      <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#8eaa7a" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+      <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+    </g>
+    <g transform="translate(54 71) rotate(107)">
+      <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#74997c" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+      <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+    </g>
+    <g transform="translate(65 54) rotate(-50) scale(0.88 0.88)">
+      <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#799b80" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+      <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+    </g>
+    <g transform="translate(70 44) rotate(81) scale(0.88 0.88)">
+      <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#97b089" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+      <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+    </g>
+    <g transform="translate(72 39) rotate(19) scale(0.88 0.88)">
+      <path d="M1 1 C-28 -10 -17 -39 -1 -38 C16 -38 21 -12 1 1Z" fill="#8aaa7e" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M0 0 Q3 -14 -2 -31" fill="none" stroke="#392d26" stroke-width="1.55" opacity="0.72"/>
+      <path d="M-9 -24 Q-8 -30 -4 -30" fill="none" stroke="#fff8e9" stroke-width="2.27" opacity="0.62"/>
+    </g>
+  </g>
+</svg>

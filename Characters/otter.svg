@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="8 28 304 304" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Pebble the otter">
+  <title>Pebble the otter</title>
+  <g id="otter_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#91664f" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M120 273 Q137 296 143 306 L149 302 L156 309 L162 305 L168 309 Q173 300 177 304 Q182 295 199 273Z" fill="#ddba8f" stroke="none" opacity="0.94"/>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="otter_head" inkscape:label="Head">
+    <g id="otter_head_shape" inkscape:label="Head shape">
+      <path d="M53 208 C54 152 99 118 165 119 C227 119 270 149 269 212 C268 251 204 282 160 282 C109 283 51 248 53 208Z" fill="#91664f" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M105 259 Q159 283 213 259 Q165 300 105 259Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="otter_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M181.8 164.7l.7 -.4M138.9 257.2l.5 .1M173.7 146.3l.4 .2M92.6 172.5l.4 .2M82.6 211.1l.12 .1M169.8 159l.7 -.4M138 215.4l.12 .1M98.3 202.5l.4 .2M146.4 244.2l.12 .1M183.5 139.8l.4 .2M164.3 204.8l.7 -.4M99.8 190.2l.12 .1M126.2 237.3l.5 .1M212.6 219.4l.7 -.4M138.6 192.9l.7 -.4M158.2 240.5l.4 .2M105.6 184.5l.3 -.7M195.5 254.7l.4 .2M121.1 235.2l.12 .1M177.1 219.7l.4 .2M152.6 171.9l.12 .1M165.2 243.8l.12 .1M169.7 256.3l.4 .2M115.6 201.2l.3 -.7M180.6 157.3l.4 .2M174.3 162.1l.7 -.4M181.8 182l.7 -.4M227.4 182.3l.12 .1M95.5 220.2l.3 -.7M104.8 161.8l.3 -.7M162 238.2l.4 .2M137.6 194.8l.3 -.7M116.3 193.7l.4 .2M110.3 145.3l.12 .1M228.7 225.6l.12 .1M104.2 234.5l.7 -.4M177.1 227.2l.4 .2M106.5 225.7l.12 .1M87.8 196.7l.12 .1M204.8 213.7l.3 -.7M193.6 205.9l.12 .1M239.3 182.4l.7 -.4M88.3 167.1l.7 -.4M133.1 210.6l.5 .1M108.8 236.2l.5 .1M161.5 204.6l.3 -.7M177.5 192.9l.4 .2M104.2 228.3l.4 .2M230.3 211.6l.3 -.7M161.3 260.4l.7 -.4M113.9 239.1l.3 -.7M85 199.9l.12 .1M216.4 148.8l.7 -.4M193.9 240l.12 .1M183.9 197.5l.3 -.7M191.3 228.8l.3 -.7M129.7 141.1l.4 .2M98.2 202.3l.12 .1M126.9 215.2l.4 .2M179 175.8l.4 .2M186.4 175.3l.7 -.4M185.5 247.7l.3 -.7M94.1 200.2l.3 -.7M207.1 175.2l.5 .1M194 220.2l.3 -.7M158.8 164.7l.5 .1M213.4 235.7l.5 .1M218.1 159.5l.3 -.7M86.9 207.3l.7 -.4M122.9 240.6l.5 .1M166 162.8l.12 .1M156 194.9l.5 .1M117.8 162.6l.12 .1M130.2 177.5l.12 .1M186.8 244.4l.12 .1M158.2 218.8l.7 -.4M97.5 181.1l.3 -.7M215.6 184.2l.3 -.7" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M101.5 153.6l.3 -.7M182.1 162.9l.4 .2M175.4 155.9l.4 .2M133.7 175.5l.4 .2M86.9 219.5l.7 -.4M110.9 227.3l.7 -.4M161.2 198.2l.3 -.7M91.7 199.4l.3 -.7M114.7 242.5l.7 -.4M157.3 218.6l.4 .2M152.1 256.2l.5 .1M206.9 208.2l.12 .1M181.9 225.7l.12 .1M215.6 220.5l.7 -.4M133.4 225.3l.4 .2M174.3 153.3l.4 .2M157 132.2l.4 .2M170.5 244.9l.5 .1M92.6 194.8l.3 -.7M159.3 190.7l.3 -.7M152.9 235.2l.5 .1M136.8 160.2l.3 -.7M105 231.9l.12 .1M232 185.2l.5 .1M177.8 155.8l.12 .1M170 130.7l.12 .1M141.3 188.1l.12 .1M111.7 222l.7 -.4M219.1 214.2l.3 -.7M113.5 249.3l.7 -.4M197 208.2l.12 .1M119.5 167.5l.5 .1M200.2 175.5l.7 -.4M138.4 136.9l.3 -.7M168.7 257.7l.5 .1M220.2 214.9l.12 .1M184.8 184.8l.3 -.7M136.9 234.8l.5 .1M136.9 248.2l.5 .1" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="otter_ear_left" inkscape:label="Ear left" transform="translate(73 145) rotate(-16) scale(1 1)">
+      <ellipse cx="0" cy="0" rx="22" ry="23" fill="#91664f" stroke="#392d26" stroke-width="2.23"/>
+      <ellipse cx="1" cy="0" rx="13.64" ry="15.41" fill="#e1bf95" stroke="#392d26" stroke-width="1.46"/>
+      <path d="M-10.120000000000001 -6.44 Q-3.74 -17.71 8.36 -9.89" fill="none" stroke="#392d26" stroke-width="2" opacity="0.15"/>
+      <g transform="translate(0 0) scale(0.73 0.73)">
+        <path d="M-21 11 l2 4 M-15 19 l2 3 M-10 20 l2 3 M13 -21 l4 3 M17 -15 l2 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+    </g>
+    <g id="otter_ear_right" inkscape:label="Ear right" transform="translate(246 144) rotate(-17) scale(-1 1)">
+      <ellipse cx="0" cy="0" rx="22" ry="23" fill="#91664f" stroke="#392d26" stroke-width="2.23"/>
+      <ellipse cx="1" cy="0" rx="13.64" ry="15.41" fill="#e1bf95" stroke="#392d26" stroke-width="1.46"/>
+      <path d="M-10.120000000000001 -6.44 Q-3.74 -17.71 8.36 -9.89" fill="none" stroke="#392d26" stroke-width="2" opacity="0.15"/>
+      <g transform="translate(0 0) scale(0.73 0.73)">
+        <path d="M-21 11 l2 4 M-15 19 l2 3 M-10 20 l2 3 M13 -21 l4 3 M17 -15 l2 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+    </g>
+    <g id="otter_face" inkscape:label="Face">
+      <g id="otter_coat_markings" inkscape:label="Coat markings">
+        <path d="M78 231 C80 204 233 200 244 229 C253 254 188 266 161 265 C128 267 74 251 78 231Z" fill="#dfbf98" stroke="none"/>
+        <path d="M81 177 l4 -2 M81 182 l6 -3 M87 182 l4 -1 M93 198 l-4 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M81 177 l4 -2 M81 182 l6 -3 M87 182 l4 -1 M93 198 l-4 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        </g>
+        <path d="M156 132 l1 -4 M162 132 l.5 -5 M166 132 v-3 M172 132 l-1 -3 M177 133 l-1.5 -4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+      <g id="otter_blush" inkscape:label="Blush">
+        <ellipse cx="100" cy="214" rx="14" ry="7.7" fill="#ed9785" stroke="none" transform="rotate(-6 100 214)" opacity="0.55"/>
+        <ellipse cx="103" cy="212" rx="11" ry="6" fill="#ed9785" stroke="none" transform="rotate(4 103 212)" opacity="0.26"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="100" cy="214" rx="14" ry="7.7" fill="#ed9785" stroke="none" transform="rotate(-6 100 214)" opacity="0.55"/>
+          <ellipse cx="103" cy="212" rx="11" ry="6" fill="#ed9785" stroke="none" transform="rotate(4 103 212)" opacity="0.26"/>
+        </g>
+      </g>
+      <g id="otter_brow_left" inkscape:label="Brow left" transform="translate(115 169) rotate(-5) scale(1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="otter_eye_left" inkscape:label="Eye left" transform="translate(114 194) rotate(2)">
+        <ellipse cx="0" cy="0" rx="11.5" ry="11.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(-4 0 0)"/>
+        <path d="M-11.5 -1 Q-7.13 -16.099999999999998 0 -11.5 Q11.5 -10.12 11.5 0 Q0 -17.94 -11.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="otter_pupil_left" inkscape:label="Pupil left" transform="translate(2.05 0.64)">
+          <ellipse cx="0" cy="0" rx="6.78" ry="8.06" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.56" ry="6.45" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.3" cy="-3.87" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.03" cy="3.71" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-12.15 -1 C-10.12 -14.950000000000001 7.13 -16.33 12.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="otter_brow_right" inkscape:label="Brow right" transform="translate(205 168) rotate(1) scale(-1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="otter_eye_right" inkscape:label="Eye right" transform="translate(206 193) rotate(-2)">
+        <ellipse cx="0" cy="0" rx="11.5" ry="11.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(4 0 0)"/>
+        <path d="M-11.5 -1 Q-7.13 -16.099999999999998 0 -11.5 Q11.5 -10.12 11.5 0 Q0 -17.94 -11.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="otter_pupil_right" inkscape:label="Pupil right" transform="translate(-2.05 0.64)">
+          <ellipse cx="0" cy="0" rx="6.78" ry="8.06" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.56" ry="6.45" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.3" cy="-3.87" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.03" cy="3.71" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-12.15 -1 C-10.12 -14.950000000000001 7.13 -16.33 12.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="otter_snout" inkscape:label="Snout">
+        <g id="otter_muzzle" inkscape:label="Muzzle" transform="translate(160 234) scale(1.08 0.95)">
+          <path d="M0 -16 C-13 -23 -40 -17 -42 0 C-44 20 -14 26 0 15 C14 26 44 20 42 0 C40 -17 13 -23 0 -16Z" fill="#e9cfa6" stroke="#392d26" stroke-width="1.37"/>
+        </g>
+        <g id="otter_smile" inkscape:label="Smile" transform="translate(160 238) scale(1.05 1.05)">
+          <path d="M0 -8 Q-1 -4 0 0 M-15 -1 C-12 6 -4 7 0 0 C4 7 12 5 15 -2" fill="none" stroke="#392d26" stroke-width="1.75"/>
+        </g>
+        <g id="otter_nose" inkscape:label="Nose" transform="translate(160 221) scale(0.83 0.82)">
+          <path d="M-15 -1 C-15 -8 -6 -12 1 -12 C9 -12 16 -8 15 -1 C14 6 5 10 0 10 C-5 10 -15 5 -15 -1Z" fill="#302923" stroke="#392d26" stroke-width="1.58"/>
+          <path d="M-10 -4 Q-8 -9 1 -8 Q3 -7 -2 -6 Q-6 -6 -10 -4Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+          <ellipse cx="5" cy="-6" rx="1" ry="1" fill="#fff8e9" stroke="none" opacity="0.38"/>
+        </g>
+        <g id="otter_whiskers" inkscape:label="Whiskers">
+          <g transform="translate(145 234)">
+            <path d="M-17 -5 Q-45 -17 -76 -14 M-18 0 Q-55 -4 -81 3 M-17 5 Q-48 8 -74 18" fill="none" stroke="#46362b" stroke-width="1.12" opacity="0.86"/>
+            <ellipse cx="-11" cy="-6" rx="1.3" ry="1.3" fill="#392d26" stroke="none" opacity="0.7"/>
+            <ellipse cx="-9" cy="1" rx="1.1" ry="1.1" fill="#392d26" stroke="none" opacity="0.7"/>
+            <ellipse cx="-15" cy="4" rx="1.2" ry="1.2" fill="#392d26" stroke="none" opacity="0.8"/>
+          </g>
+          <g transform="translate(320 0) scale(-1 1)">
+            <g transform="translate(145 234)">
+              <path d="M-17 -5 Q-45 -17 -76 -14 M-18 0 Q-55 -4 -81 3 M-17 5 Q-48 8 -74 18" fill="none" stroke="#46362b" stroke-width="1.12" opacity="0.86"/>
+              <ellipse cx="-11" cy="-6" rx="1.3" ry="1.3" fill="#392d26" stroke="none" opacity="0.7"/>
+              <ellipse cx="-9" cy="1" rx="1.1" ry="1.1" fill="#392d26" stroke="none" opacity="0.7"/>
+              <ellipse cx="-15" cy="4" rx="1.2" ry="1.2" fill="#392d26" stroke="none" opacity="0.8"/>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

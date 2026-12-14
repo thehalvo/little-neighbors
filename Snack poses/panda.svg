@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="8 28 304 304" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Bao the panda with bamboo">
+  <title>Bao the panda with bamboo</title>
+  <g id="panda_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#f3edda" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M86 303 Q94 293 111 285 L130 280 Q135 295 126 308 Q103 307 86 303Z" fill="#414038" stroke="none"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M86 303 Q94 293 111 285 L130 280 Q135 295 126 308 Q103 307 86 303Z" fill="#414038" stroke="none"/>
+    </g>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="panda_head" inkscape:label="Head">
+    <g id="panda_head_shape" inkscape:label="Head shape">
+      <path d="M60 197 C60 141 99 102 158 102 C220 98 258 143 260 198 C264 248 210 290 163 291 C115 295 57 257 60 197Z" fill="#f3edda" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M105 268 Q159 292 213 268 Q165 309 105 268Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="panda_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M236.2 211.6l.5 .1M173.7 239.6l.5 .1M195.4 249.3l.7 -.4M90.9 154.7l.7 -.4M101.2 199.6l.7 -.4M167.3 228.9l.12 .1M229.2 166.5l.3 -.7M154.4 236.2l.7 -.4M192.9 224.1l.4 .2M199.9 145.5l.12 .1M166.9 204.9l.12 .1M236.4 191.5l.7 -.4M137.7 213.9l.3 -.7M188.4 141.6l.3 -.7M159.4 194.6l.3 -.7M126.3 154.6l.3 -.7M125 253.1l.3 -.7M228.8 208.6l.3 -.7M187.7 220.8l.5 .1M131 197.4l.7 -.4M237.3 198.3l.12 .1M130.1 138.8l.4 .2M108.5 172.1l.7 -.4M87.7 217.1l.3 -.7M176.6 262.4l.3 -.7M136.1 167.8l.3 -.7M166 192l.5 .1M217.4 225.5l.7 -.4M110.9 237.5l.4 .2M134.8 197.7l.5 .1M189.9 147.1l.5 .1M112.1 199.5l.7 -.4M114.9 198l.3 -.7M129.7 240.9l.12 .1M225.8 211.2l.4 .2M128.1 138.2l.4 .2M120.5 162.3l.5 .1M88 172.5l.4 .2M105.4 206l.4 .2M156.8 177l.12 .1M227 236.2l.7 -.4M178.2 132.3l.4 .2M131.3 239.9l.4 .2M123.2 197.4l.5 .1M192.6 143.3l.3 -.7M170.8 195l.3 -.7M183.4 138.1l.12 .1M186.7 120.9l.5 .1M206.8 196l.4 .2M185.3 239.7l.5 .1M116.6 233l.4 .2M195.1 217.8l.3 -.7M207.5 144.2l.5 .1M167.4 125.7l.5 .1M123.5 261.3l.4 .2M219.9 221l.7 -.4M157.5 271.4l.3 -.7M172.7 183.3l.3 -.7M126.6 183l.3 -.7M187.2 247.9l.7 -.4M225.9 157.4l.5 .1M82.4 198.4l.3 -.7M140.7 266.6l.12 .1M183.2 252.3l.12 .1M163.6 114l.7 -.4M100.9 218l.4 .2M217.1 169.1l.3 -.7M138.2 178.7l.3 -.7M156 125.4l.4 .2M185.7 157.6l.12 .1M213.4 165.5l.4 .2M226.9 163.7l.7 -.4M198.9 232.7l.5 .1M148 115.8l.4 .2M230 181.4l.5 .1M133.5 145.4l.4 .2M171.1 270.9l.5 .1M94.2 212.5l.7 -.4" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M175.4 268.2l.12 .1M170.7 145.9l.4 .2M221.1 167l.5 .1M85.8 217.8l.4 .2M152.1 272.4l.4 .2M218.5 158.1l.5 .1M130.5 134.3l.12 .1M213.5 230.6l.7 -.4M94.5 191.2l.12 .1M183.1 246.2l.4 .2M169.2 245.5l.12 .1M95.9 227.4l.5 .1M169.5 149.6l.3 -.7M150 240.8l.5 .1M215.3 138.6l.12 .1M101.4 208.2l.12 .1M199.4 138l.3 -.7M230.1 226.6l.4 .2M213.5 168.4l.12 .1M183.2 182.9l.3 -.7M170.6 236.5l.12 .1M183.4 197.2l.4 .2M119.3 181.8l.7 -.4M159.3 146.3l.5 .1M143.7 251l.7 -.4M107.5 148.9l.12 .1M171.1 204.2l.4 .2M94.7 219.4l.7 -.4M175.6 125.7l.3 -.7M209.9 141.2l.12 .1M157.8 251.5l.3 -.7M127.9 249l.7 -.4M150.5 159.7l.7 -.4M185.4 169.3l.12 .1M224.2 168.4l.3 -.7M170.6 245.2l.7 -.4M143.6 187l.7 -.4M137.5 243.7l.3 -.7M189 238.6l.12 .1" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="panda_ear_left" inkscape:label="Ear left" transform="translate(79 130) rotate(-32) scale(1 1)">
+      <ellipse cx="0" cy="0" rx="30" ry="34" fill="#3a3933" stroke="#392d26" stroke-width="2.16"/>
+      <ellipse cx="0" cy="-1" rx="18" ry="22" fill="#58534a" stroke="#392d26" stroke-width="1.33"/>
+      <path d="M-20 13 l2 4 M-15 21 l1 3 M19 -16 l-3 -5" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-14 -12 Q-13 -18 -4 -20" fill="none" stroke="#fff8e9" stroke-width="1.2" opacity="0.4"/>
+    </g>
+    <g id="panda_ear_right" inkscape:label="Ear right" transform="translate(240 125) rotate(-33) scale(-1 1)">
+      <ellipse cx="0" cy="0" rx="30" ry="34" fill="#3a3933" stroke="#392d26" stroke-width="2.16"/>
+      <ellipse cx="0" cy="-1" rx="18" ry="22" fill="#58534a" stroke="#392d26" stroke-width="1.33"/>
+      <path d="M-20 13 l2 4 M-15 21 l1 3 M19 -16 l-3 -5" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-14 -12 Q-13 -18 -4 -20" fill="none" stroke="#fff8e9" stroke-width="1.2" opacity="0.4"/>
+    </g>
+    <g id="panda_face" inkscape:label="Face">
+      <g id="panda_coat_markings" inkscape:label="Coat markings">
+        <path d="M87 198 C88 177 110 154 127 161 C148 168 153 211 139 221 C115 239 84 223 87 198Z" fill="#403f36" stroke="none"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M87 198 C88 177 110 154 127 161 C148 168 153 211 139 221 C115 239 84 223 87 198Z" fill="#403f36" stroke="none"/>
+        </g>
+        <path d="M98 185 l6 -7 M101 188 l5 -7 M110 219 l6 2 M115 174 l6 -1" fill="none" stroke="#fff8e9" stroke-width="1.22" opacity="0.28"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M98 185 l6 -7 M101 188 l5 -7 M110 219 l6 2 M115 174 l6 -1" fill="none" stroke="#fff8e9" stroke-width="1.22" opacity="0.28"/>
+        </g>
+        <path d="M75 183 l3 -6 M80 181 l2 -4 M82 235 l5 4 M90 235 l4 4 M90 229 l3 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <path d="M75 183 l3 -6 M80 181 l2 -4 M82 235 l5 4 M90 235 l4 4 M90 229 l3 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        </g>
+      </g>
+      <g id="panda_blush" inkscape:label="Blush">
+        <ellipse cx="105" cy="232" rx="14" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 105 232)" opacity="0.46"/>
+        <ellipse cx="108" cy="230" rx="11" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 108 230)" opacity="0.22"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="105" cy="232" rx="14" ry="7.7" fill="#d97c70" stroke="none" transform="rotate(-6 105 232)" opacity="0.46"/>
+          <ellipse cx="108" cy="230" rx="11" ry="6" fill="#d97c70" stroke="none" transform="rotate(4 108 230)" opacity="0.22"/>
+        </g>
+      </g>
+      <g id="panda_lid_left" inkscape:label="Lid left" transform="translate(119 195) rotate(5) scale(1.05 1)">
+        <path d="M-11 0 Q-1 9 11 0 Q10 4 5 6 Q-4 10 -11 0Z" fill="#fff8e9" stroke="none"/>
+        <path d="M-11 0 Q0 9 11 0" fill="none" stroke="#fff8e9" stroke-width="1.55" opacity="1"/>
+      </g>
+      <g id="panda_lid_right" inkscape:label="Lid right" transform="translate(201 194) rotate(-5) scale(1.05 1)">
+        <path d="M-11 0 Q-1 9 11 0 Q10 4 5 6 Q-4 10 -11 0Z" fill="#fff8e9" stroke="none"/>
+        <path d="M-11 0 Q0 9 11 0" fill="none" stroke="#fff8e9" stroke-width="1.55" opacity="1"/>
+      </g>
+      <g id="panda_snout" inkscape:label="Snout">
+        <g id="panda_muzzle" inkscape:label="Muzzle" transform="translate(160 241) scale(1.04 1)">
+          <path d="M0 -16 C-13 -23 -40 -17 -42 0 C-44 20 -14 26 0 15 C14 26 44 20 42 0 C40 -17 13 -23 0 -16Z" fill="#faf3e2" stroke="#392d26" stroke-width="1.37"/>
+        </g>
+        <g id="panda_smile" inkscape:label="Smile" transform="translate(160 244)">
+          <path d="M0 -8 Q-1 -4 0 0 M-15 -1 C-12 6 -4 7 0 0 C4 7 12 5 15 -2" fill="none" stroke="#392d26" stroke-width="1.75"/>
+        </g>
+        <g id="panda_nose" inkscape:label="Nose" transform="translate(160 227) scale(0.87 0.91)">
+          <path d="M-15 -1 C-15 -8 -6 -12 1 -12 C9 -12 16 -8 15 -1 C14 6 5 10 0 10 C-5 10 -15 5 -15 -1Z" fill="#302923" stroke="#392d26" stroke-width="1.58"/>
+          <path d="M-10 -4 Q-8 -9 1 -8 Q3 -7 -2 -6 Q-6 -6 -10 -4Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+          <ellipse cx="5" cy="-6" rx="1" ry="1" fill="#fff8e9" stroke="none" opacity="0.38"/>
+        </g>
+      </g>
+    </g>
+  </g>
+  <g id="panda_holding" inkscape:label="Holding">
+    <g id="panda_treat" inkscape:label="Treat" transform="translate(160 275) scale(0.87 0.87) translate(-60 -60)">
+      <g id="panda_snack" inkscape:label="Snack">
+        <path d="M27 103 L47 66 L68 33 L80 13" fill="none" stroke="#392d26" stroke-width="14"/>
+        <path d="M27 103 L47 66 L68 33 L80 13" fill="none" stroke="#a1aa59" stroke-width="10" opacity="1"/>
+        <path d="M-6 -8 L9 1 L5 6 L-9 -3Z" fill="#cad47c" stroke="#392d26" stroke-width="1.86" transform="translate(46 68)"/>
+        <path d="M-6 -8 L9 1 L5 6 L-9 -3Z" fill="#cad47c" stroke="#392d26" stroke-width="1.86" transform="translate(66 34)"/>
+        <g transform="translate(50 62) rotate(112) scale(0.67 1.11)">
+          <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#728b4b" stroke="#392d26" stroke-width="2"/>
+          <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+          <path d="M-3 -9 Q-14 -20 -3 -38 Q-7 -23 -3 -9Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+        </g>
+        <g transform="translate(49 63) rotate(-27) scale(0.77 1.06)">
+          <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#96ad57" stroke="#392d26" stroke-width="2"/>
+          <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+          <path d="M-3 -9 Q-14 -20 -3 -38 Q-7 -23 -3 -9Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+        </g>
+        <g transform="translate(67 35) rotate(87) scale(0.6 0.79)">
+          <path d="M0 0 C-21 -12 -16 -36 1 -53 Q26 -21 0 0Z" fill="#7e984e" stroke="#392d26" stroke-width="2"/>
+          <path d="M0 0 Q4 -18 0 -41 M2 -19 L-7 -28 M2 -27 l6 -8" fill="none" stroke="#392d26" stroke-width="1.6" opacity="0.81"/>
+        </g>
+        <path d="M29 91 l8 -15 M55 49 l5 -9" fill="none" stroke="#fff8e9" stroke-width="1.92" opacity="0.62"/>
+      </g>
+    </g>
+    <g id="panda_paw_left" inkscape:label="Paw left" transform="translate(116 288) rotate(34) scale(1 1)">
+      <path d="M-22 2 C-23 -11 -14 -25 0 -25 C15 -26 24 -11 23 0 C23 16 15 24 0 24 C-13 24 -21 17 -22 2Z" fill="#3b3934" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M-6 -23 Q-10 -18 -9 -14 M3 -24 Q0 -20 1 -15" fill="none" stroke="#b79979" stroke-width="1.52" opacity="0.9"/>
+      <path d="M-15 7 l1 4 M-10 10 l1 4 M-5 11 l1 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-18 8 Q-8 22 17 12 Q12 24 -4 22 Q-14 20 -18 8Z" fill="#392d26" stroke="none" opacity="0.12"/>
+    </g>
+    <g id="panda_paw_right" inkscape:label="Paw right" transform="translate(204 287) rotate(-33) scale(-1 1)">
+      <path d="M-22 2 C-23 -11 -14 -25 0 -25 C15 -26 24 -11 23 0 C23 16 15 24 0 24 C-13 24 -21 17 -22 2Z" fill="#3b3934" stroke="#392d26" stroke-width="2.15"/>
+      <path d="M-6 -23 Q-10 -18 -9 -14 M3 -24 Q0 -20 1 -15" fill="none" stroke="#b79979" stroke-width="1.52" opacity="0.9"/>
+      <path d="M-15 7 l1 4 M-10 10 l1 4 M-5 11 l1 3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      <path d="M-18 8 Q-8 22 17 12 Q12 24 -4 22 Q-14 20 -18 8Z" fill="#392d26" stroke="none" opacity="0.12"/>
+    </g>
+  </g>
+</svg>

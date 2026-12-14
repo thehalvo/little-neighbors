@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="8 28 304 304" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Maple the bear">
+  <title>Maple the bear</title>
+  <g id="bear_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#99775d" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="bear_head" inkscape:label="Head">
+    <g id="bear_head_shape" inkscape:label="Head shape">
+      <path d="M62 203 C59 144 97 101 158 102 C215 100 257 138 259 200 C264 239 211 285 159 285 C108 286 57 245 62 203Z" fill="#99775d" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M105 262 Q159 286 213 262 Q165 303 105 262Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="bear_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M172.5 151l.5 .1M95 155.8l.5 .1M236.2 175.8l.12 .1M173.7 138.6l.7 -.4M95.4 161.8l.5 .1M158 127.7l.7 -.4M139.4 178l.7 -.4M90.9 221.7l.5 .1M148.6 205.4l.7 -.4M123.1 221.6l.12 .1M171.9 236.5l.3 -.7M105.1 248.4l.3 -.7M192.2 186.7l.4 .2M169.3 261.5l.3 -.7M149.1 195.6l.7 -.4M140.9 137.6l.4 .2M215.1 233.4l.4 .2M142.9 242l.12 .1M178.9 231.3l.3 -.7M191.3 220.7l.3 -.7M128 185.3l.4 .2M152 141.9l.5 .1M222 144.8l.4 .2M84.1 185.9l.12 .1M119 180.3l.3 -.7M184.5 132.4l.7 -.4M162.8 256.3l.7 -.4M100.8 142.3l.3 -.7M148 259l.7 -.4M224.2 216l.5 .1M146.5 193.1l.5 .1M192.9 237.5l.12 .1M127.9 184.4l.5 .1M167.9 209.3l.7 -.4M213.5 167.4l.12 .1M111.1 189.8l.12 .1M131.4 207.1l.5 .1M98.2 206l.7 -.4M86.7 189l.7 -.4M152.1 180.6l.7 -.4M163.9 128.9l.5 .1M87.9 194.1l.4 .2M129.5 265.5l.12 .1M93.8 209.5l.3 -.7M107.8 165.5l.3 -.7M205.8 166.9l.7 -.4M92.3 230.6l.4 .2M158.6 115l.3 -.7M94.8 194.5l.12 .1M130.4 195l.12 .1M102 151.6l.5 .1M103.1 203l.7 -.4M208.2 180.3l.3 -.7M160.5 264.7l.4 .2M99.1 195.9l.5 .1M222.9 226.6l.5 .1M160 119.7l.12 .1M177.9 194.5l.3 -.7M188.2 264.8l.7 -.4M141 139.2l.7 -.4M182.9 132.3l.12 .1M179 159.7l.12 .1M150.6 245.3l.5 .1M159.7 155.5l.4 .2M178.4 226.6l.3 -.7M200.9 258.4l.5 .1M97.3 163.9l.12 .1M97.7 176.6l.12 .1M167.7 194.5l.4 .2M93.5 153.7l.5 .1M184 260.8l.3 -.7M198.7 183l.7 -.4M81.6 187.6l.7 -.4M198.6 186.7l.5 .1M121.1 248.9l.12 .1M162.1 229.4l.12 .1M143.2 118l.12 .1M217 167.9l.7 -.4" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M187.8 167.4l.3 -.7M155.7 139.5l.12 .1M133.2 264.2l.4 .2M193.6 132.1l.3 -.7M144 150.8l.12 .1M104.3 180.7l.5 .1M112.2 201.9l.5 .1M185.3 234.9l.3 -.7M89.4 157l.4 .2M200.8 217.7l.4 .2M113.3 218.9l.5 .1M224.3 240.9l.7 -.4M80.2 200l.3 -.7M120 197.2l.12 .1M212.7 160.3l.5 .1M125.2 210.1l.7 -.4M209.5 225.6l.5 .1M160.6 155.4l.3 -.7M167.4 217.7l.12 .1M197.1 142.1l.12 .1M146.9 189.9l.3 -.7M163 118.9l.7 -.4M213.4 133.4l.5 .1M104.7 242.2l.5 .1M101.1 238.8l.4 .2M181.5 241.6l.3 -.7M214.5 175.3l.5 .1M99.5 203l.3 -.7M153.8 228.3l.5 .1M215.5 192.3l.4 .2M166.6 250.5l.4 .2M99.3 196.6l.5 .1M181.7 187.3l.12 .1M144.6 206.2l.12 .1M83.3 216.3l.3 -.7M192.7 171.1l.7 -.4M221.5 188l.12 .1M131 139.9l.7 -.4M178.3 248.3l.5 .1" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="bear_ear_left" inkscape:label="Ear left" transform="translate(75 132) rotate(-13) scale(1 1)">
+      <ellipse cx="0" cy="0" rx="31" ry="32" fill="#99775d" stroke="#392d26" stroke-width="2.23"/>
+      <ellipse cx="1" cy="0" rx="19.22" ry="21.44" fill="#e5c598" stroke="#392d26" stroke-width="1.46"/>
+      <path d="M-14.26 -8.96 Q-5.2700000000000005 -24.64 11.78 -13.76" fill="none" stroke="#392d26" stroke-width="2" opacity="0.15"/>
+      <g transform="translate(0 0) scale(1.03 1.03)">
+        <path d="M-21 11 l2 4 M-15 19 l2 3 M-10 20 l2 3 M13 -21 l4 3 M17 -15 l2 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+    </g>
+    <g id="bear_ear_right" inkscape:label="Ear right" transform="translate(247 130) rotate(-4) scale(-1 1)">
+      <ellipse cx="0" cy="0" rx="31" ry="32" fill="#99775d" stroke="#392d26" stroke-width="2.23"/>
+      <ellipse cx="1" cy="0" rx="19.22" ry="21.44" fill="#e5c598" stroke="#392d26" stroke-width="1.46"/>
+      <path d="M-14.26 -8.96 Q-5.2700000000000005 -24.64 11.78 -13.76" fill="none" stroke="#392d26" stroke-width="2" opacity="0.15"/>
+      <g transform="translate(0 0) scale(1.03 1.03)">
+        <path d="M-21 11 l2 4 M-15 19 l2 3 M-10 20 l2 3 M13 -21 l4 3 M17 -15 l2 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+    </g>
+    <g id="bear_face" inkscape:label="Face">
+      <g id="bear_coat_markings" inkscape:label="Coat markings">
+        <g transform="translate(89 202) scale(0.9 0.9)">
+          <path d="M-6 2 l-2 3 M0 1 l-3.5 4 M-4 -5 l1 -2 M6 0 l-2.5 3 M9 6 l-1.5 2" fill="none" stroke="#392d26" stroke-width="1.12" opacity="0.68"/>
+        </g>
+        <g transform="translate(320 0) scale(-1 1)">
+          <g transform="translate(89 202) scale(0.9 0.9)">
+            <path d="M-6 2 l-2 3 M0 1 l-3.5 4 M-4 -5 l1 -2 M6 0 l-2.5 3 M9 6 l-1.5 2" fill="none" stroke="#392d26" stroke-width="1.12" opacity="0.68"/>
+          </g>
+        </g>
+        <path d="M138 123 l2 -5 M143 122 l2 -6 M148 123 l1 -5 M153 122 l1 -5 M160 122 l.5 -4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+      <g id="bear_blush" inkscape:label="Blush">
+        <ellipse cx="103" cy="214" rx="14" ry="7.7" fill="#ea9a7d" stroke="none" transform="rotate(-6 103 214)" opacity="0.43"/>
+        <ellipse cx="106" cy="212" rx="11" ry="6" fill="#ea9a7d" stroke="none" transform="rotate(4 106 212)" opacity="0.21"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="103" cy="214" rx="14" ry="7.7" fill="#ea9a7d" stroke="none" transform="rotate(-6 103 214)" opacity="0.43"/>
+          <ellipse cx="106" cy="212" rx="11" ry="6" fill="#ea9a7d" stroke="none" transform="rotate(4 106 212)" opacity="0.21"/>
+        </g>
+      </g>
+      <g id="bear_brow_left" inkscape:label="Brow left" transform="translate(120 163) rotate(-5) scale(1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="bear_eye_left" inkscape:label="Eye left" transform="translate(119 189) rotate(2)">
+        <ellipse cx="0" cy="0" rx="11" ry="11.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(-4 0 0)"/>
+        <path d="M-11.0 -1 Q-6.82 -16.099999999999998 0 -11.5 Q11.0 -10.12 11.0 0 Q0 -17.94 -11.0 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="bear_pupil_left" inkscape:label="Pupil left" transform="translate(1.96 0.64)">
+          <ellipse cx="0" cy="0" rx="6.82" ry="8.48" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.59" ry="6.78" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.32" cy="-4.07" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.05" cy="3.9" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-11.65 -1 C-9.68 -14.950000000000001 6.82 -16.33 11.78 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="bear_brow_right" inkscape:label="Brow right" transform="translate(200 162) rotate(1) scale(-1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="bear_eye_right" inkscape:label="Eye right" transform="translate(201 188) rotate(-2)">
+        <ellipse cx="0" cy="0" rx="11" ry="11.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(4 0 0)"/>
+        <path d="M-11.0 -1 Q-6.82 -16.099999999999998 0 -11.5 Q11.0 -10.12 11.0 0 Q0 -17.94 -11.0 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="bear_pupil_right" inkscape:label="Pupil right" transform="translate(-1.96 0.64)">
+          <ellipse cx="0" cy="0" rx="6.82" ry="8.48" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.59" ry="6.78" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.32" cy="-4.07" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.05" cy="3.9" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-11.65 -1 C-9.68 -14.950000000000001 6.82 -16.33 11.78 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="bear_snout" inkscape:label="Snout">
+        <g id="bear_muzzle" inkscape:label="Muzzle">
+          <ellipse cx="160" cy="228" rx="48" ry="35" fill="#e6c99a" stroke="#392d26" stroke-width="1.28"/>
+        </g>
+        <g id="bear_smile" inkscape:label="Smile" transform="translate(160 237) scale(1.03 1.03)">
+          <path d="M0 -8 Q-1 -4 0 0 M-15 -1 C-12 6 -4 7 0 0 C4 7 12 5 15 -2" fill="none" stroke="#392d26" stroke-width="1.75"/>
+        </g>
+        <g id="bear_nose" inkscape:label="Nose" transform="translate(160 217) scale(1.17 1.09)">
+          <path d="M-15 -1 C-15 -8 -6 -12 1 -12 C9 -12 16 -8 15 -1 C14 6 5 10 0 10 C-5 10 -15 5 -15 -1Z" fill="#302923" stroke="#392d26" stroke-width="1.58"/>
+          <path d="M-10 -4 Q-8 -9 1 -8 Q3 -7 -2 -6 Q-6 -6 -10 -4Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+          <ellipse cx="5" cy="-6" rx="1" ry="1" fill="#fff8e9" stroke="none" opacity="0.38"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

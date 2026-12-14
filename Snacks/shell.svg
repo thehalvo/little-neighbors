@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="-4 -4 128 128" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Scallop">
+  <title>Scallop</title>
+  <g id="shell_snack" inkscape:label="Snack">
+    <path d="M37 92 L18 69 Q1 52 14 43 Q12 28 28 27 Q34 14 46 17 Q53 6 68 16 Q83 12 88 25 Q102 24 104 40 Q117 47 106 64 L82 91 Q92 106 76 106 L60 102 Q27 115 37 92Z" fill="#efb398" stroke="#392d26" stroke-width="2.53"/>
+    <path d="M17 57 Q56 82 103 53 Q90 86 60 99 Q32 84 17 57Z" fill="#d78273" stroke="none" opacity="0.65"/>
+    <path d="M15 44 L51 92 M29 28 Q29 38 53 89 M46 18 Q45 49 57 88 M68 17 L62 88 M88 26 L67 90 M103 40 L71 92 M36 90 Q59 105 84 90" fill="none" stroke="#392d26" stroke-width="1.8"/>
+    <path d="M20 40 l3 -4 M37 29 l4 -3 M52 25 Q55 18 60 19 M74 25 l6 1 M89 32 l4 5" fill="none" stroke="#fff8e9" stroke-width="3.72" opacity="0.66"/>
+  </g>
+</svg>

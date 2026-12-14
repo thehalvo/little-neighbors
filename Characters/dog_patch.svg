@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="8 28 304 304" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Pickle the spotted puppy">
+  <title>Pickle the spotted puppy</title>
+  <g id="dog_patch_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#f5e8d2" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M120 273 Q137 296 143 306 L149 302 L156 309 L162 305 L168 309 Q173 300 177 304 Q182 295 199 273Z" fill="#f7e5c7" stroke="none" opacity="0.94"/>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="dog_patch_collar" inkscape:label="Collar">
+    <path d="M119 275 L120 289 Q159 304 201 288 L199 274Z" fill="#71968c" stroke="#392d26" stroke-width="1.45"/>
+    <ellipse cx="163" cy="297" rx="9" ry="9" fill="#392d26" stroke="none"/>
+    <ellipse cx="163" cy="297" rx="7.6" ry="7.6" fill="#e6b05d" stroke="none"/>
+    <path d="M158 298 Q162 295 169 297 M163 298 v5" fill="none" stroke="#392d26" stroke-width="1.6"/>
+    <ellipse cx="161" cy="293" rx="1.6" ry="1.6" fill="#fff8e9" stroke="none"/>
+  </g>
+  <g id="dog_patch_head" inkscape:label="Head">
+    <g id="dog_patch_head_shape" inkscape:label="Head shape">
+      <path d="M66 194 C67 140 100 110 157 109 C220 105 258 147 255 196 C256 245 211 281 158 282 C112 282 65 246 66 194Z" fill="#f5e8d2" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M105 258 Q159 282 213 258 Q165 299 105 258Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="dog_patch_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M100.3 147l.5 .1M209.9 212.8l.4 .2M141.3 124.7l.7 -.4M165.9 179l.7 -.4M113.7 206.2l.12 .1M172.3 244.8l.4 .2M121.4 144.5l.12 .1M138.3 144.1l.5 .1M151.3 135.6l.3 -.7M90.3 174.1l.7 -.4M149.2 184.6l.7 -.4M211.3 211.3l.7 -.4M123.7 161.6l.7 -.4M146.9 270.5l.3 -.7M174.4 256.7l.3 -.7M91.9 210.4l.5 .1M146.6 266.7l.7 -.4M206.2 134.2l.7 -.4M212.7 176.8l.3 -.7M218.1 232.6l.3 -.7M174.7 201.8l.7 -.4M122.3 215.8l.4 .2M180.4 215.8l.5 .1M153.9 271.1l.4 .2M166.4 232.5l.12 .1M93.2 183.9l.5 .1M171.3 197.5l.4 .2M194.7 242.3l.3 -.7M143.3 160.8l.12 .1M154 169.1l.3 -.7M114.4 225.2l.4 .2M185.5 171.5l.12 .1M165.8 260.3l.3 -.7M221.1 218l.3 -.7M153.8 157.1l.7 -.4M193.4 212.6l.12 .1M113.6 154.7l.12 .1M120.3 229.9l.7 -.4M186 160.2l.4 .2M113.2 184.2l.12 .1M130.5 160.8l.12 .1M126.6 184.2l.3 -.7M194.3 129l.4 .2M224.4 200.2l.12 .1M156.9 180.4l.5 .1M181.4 245.3l.7 -.4M188 191.4l.12 .1M187.4 203.9l.7 -.4M209.3 141.5l.5 .1M145 163.6l.12 .1M154.4 209.5l.7 -.4M148.2 169.6l.5 .1M160.1 161.1l.3 -.7M183.7 166l.3 -.7M151.7 265.7l.5 .1M143 266.3l.12 .1M226.8 205.1l.4 .2M173.8 184.5l.12 .1M113.2 212.3l.4 .2M151 177.7l.3 -.7M199.8 252.7l.4 .2M176.3 182.4l.7 -.4M140.5 253.4l.5 .1M112.9 152.2l.4 .2M81.9 202l.12 .1M127.9 166.1l.5 .1M132.4 219.3l.5 .1M137.4 154.5l.3 -.7M132.2 210.8l.7 -.4M145.7 166.1l.4 .2M138.8 202.8l.7 -.4M174.5 265.4l.7 -.4M170.2 179l.3 -.7M111.1 234.1l.3 -.7M185.7 178.1l.5 .1M135.1 168.2l.7 -.4M172.3 237.5l.4 .2M230.5 186.7l.4 .2" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M113.5 155.8l.4 .2M180.7 139l.12 .1M221.5 204.9l.12 .1M85.5 204.8l.5 .1M222.9 155.7l.5 .1M173.7 138.6l.7 -.4M163.2 249.3l.12 .1M132.9 135.8l.12 .1M136.7 173.6l.3 -.7M157.8 206l.7 -.4M178.8 202.5l.3 -.7M115.3 255.4l.5 .1M121.4 255.6l.7 -.4M152.5 264.2l.5 .1M218.5 178.9l.3 -.7M148.7 145.1l.5 .1M109.5 211l.12 .1M148.6 180l.4 .2M121.6 133.9l.12 .1M155.6 167.3l.12 .1M101.3 214.6l.12 .1M115.4 227.7l.5 .1M204.5 202.4l.12 .1M182.9 210.7l.5 .1M101.3 217.5l.3 -.7M89 178.4l.7 -.4M87 197.2l.4 .2M142.4 162.7l.12 .1M140.8 175.3l.4 .2M181.5 251.1l.12 .1M87.2 168.4l.5 .1M152.6 161.9l.4 .2M233.1 210l.5 .1M217.3 138l.5 .1M178.4 242.8l.7 -.4M127.3 262.5l.5 .1M189.1 158.5l.7 -.4M94.1 163.7l.7 -.4M189.5 160.8l.4 .2" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="dog_patch_ear_left" inkscape:label="Ear left" transform="translate(93 124) rotate(6) scale(1 1)">
+      <g transform="scale(.96 .89)">
+        <path d="M7 8 C-8 9 -3 -9 -28 -7 C-55 -6 -56 42 -55 67 C-55 92 -50 119 -34 118 C-15 117 -9 99 -7 78 C-6 52 -1 36 7 19 Q10 10 7 8Z" fill="#59473c" stroke="#392d26" stroke-width="2.25"/>
+        <path d="M-34 16 C-44 21 -42 97 -29 97 C-24 97 -26 63 -25 46 Q-23 12 -34 16Z" fill="#43372f" stroke="#392d26" stroke-width="1.22"/>
+        <path d="M-47 78 l1 4 M-43 84 l1 3 M-37 105 l1 4 M-33 104 l1 3 M-14 73 l1 -4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        <path d="M-51 41 C-51 10 -39 2 -32 0 Q-46 14 -48 50Z" fill="#fff8e9" stroke="none" opacity="0.19"/>
+      </g>
+    </g>
+    <g id="dog_patch_ear_right" inkscape:label="Ear right" transform="translate(228 121) rotate(-7) scale(-1 1)">
+      <g transform="scale(.96 .89)">
+        <path d="M7 8 C-8 9 -3 -9 -28 -7 C-55 -6 -56 42 -55 67 C-55 92 -50 119 -34 118 C-15 117 -9 99 -7 78 C-6 52 -1 36 7 19 Q10 10 7 8Z" fill="#b47847" stroke="#392d26" stroke-width="2.25"/>
+        <path d="M-34 16 C-44 21 -42 97 -29 97 C-24 97 -26 63 -25 46 Q-23 12 -34 16Z" fill="#43372f" stroke="#392d26" stroke-width="1.22"/>
+        <path d="M-47 78 l1 4 M-43 84 l1 3 M-37 105 l1 4 M-33 104 l1 3 M-14 73 l1 -4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+        <path d="M-51 41 C-51 10 -39 2 -32 0 Q-46 14 -48 50Z" fill="#fff8e9" stroke="none" opacity="0.19"/>
+      </g>
+    </g>
+    <g id="dog_patch_face" inkscape:label="Face">
+      <g id="dog_patch_coat_markings" inkscape:label="Coat markings">
+        <path d="M95 183 C91 154 109 132 123 132 C151 132 160 171 145 204 Q126 235 104 219 Q89 208 95 183Z" fill="#5b493d" stroke="none"/>
+        <ellipse cx="204" cy="156" rx="16" ry="9" fill="#c58451" stroke="none" transform="rotate(13 204 156)"/>
+        <ellipse cx="215" cy="222" rx="12" ry="9" fill="#c58451" stroke="none" transform="rotate(-12 215 222)"/>
+        <path d="M107 156 l6 -6 M114 155 l4 -5" fill="none" stroke="#fff8e9" stroke-width="1.2" opacity="0.45"/>
+        <path d="M204 216 l3 3 M210 215 l3 4 M215 212 l3 4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+      <g id="dog_patch_blush" inkscape:label="Blush">
+        <ellipse cx="106" cy="217" rx="11" ry="7.7" fill="#e9a07d" stroke="none" transform="rotate(-6 106 217)" opacity="0.39"/>
+        <ellipse cx="109" cy="215" rx="8" ry="6" fill="#e9a07d" stroke="none" transform="rotate(4 109 215)" opacity="0.19"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="106" cy="217" rx="11" ry="7.7" fill="#e9a07d" stroke="none" transform="rotate(-6 106 217)" opacity="0.39"/>
+          <ellipse cx="109" cy="215" rx="8" ry="6" fill="#e9a07d" stroke="none" transform="rotate(4 109 215)" opacity="0.19"/>
+        </g>
+      </g>
+      <g id="dog_patch_brow_left" inkscape:label="Brow left" transform="translate(123 164) rotate(-5) scale(1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#f9ddac" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="dog_patch_eye_left" inkscape:label="Eye left" transform="translate(122 193) rotate(2)">
+        <ellipse cx="0" cy="0" rx="11.5" ry="12.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(-4 0 0)"/>
+        <path d="M-11.5 -1 Q-7.13 -17.5 0 -12.5 Q11.5 -11.0 11.5 0 Q0 -19.5 -11.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="dog_patch_pupil_left" inkscape:label="Pupil left" transform="translate(2.05 0.64)">
+          <ellipse cx="0" cy="0" rx="7.06" ry="8.83" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.79" ry="7.06" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.4" cy="-4.24" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.12" cy="4.06" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-12.15 -1 C-10.12 -16.25 7.13 -17.75 12.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="dog_patch_brow_right" inkscape:label="Brow right" transform="translate(197 163) rotate(1) scale(-1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="dog_patch_eye_right" inkscape:label="Eye right" transform="translate(198 192) rotate(-2)">
+        <ellipse cx="0" cy="0" rx="11.5" ry="12.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(4 0 0)"/>
+        <path d="M-11.5 -1 Q-7.13 -17.5 0 -12.5 Q11.5 -11.0 11.5 0 Q0 -19.5 -11.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="dog_patch_pupil_right" inkscape:label="Pupil right" transform="translate(-2.05 0.64)">
+          <ellipse cx="0" cy="0" rx="7.06" ry="8.83" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="5.79" ry="7.06" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.4" cy="-4.24" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.12" cy="4.06" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-12.15 -1 C-10.12 -16.25 7.13 -17.75 12.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="dog_patch_snout" inkscape:label="Snout">
+        <g id="dog_patch_muzzle" inkscape:label="Muzzle">
+          <ellipse cx="160" cy="235" rx="48" ry="35" fill="#ecd6b9" stroke="#392d26" stroke-width="1.28"/>
+        </g>
+        <g id="dog_patch_smile" inkscape:label="Smile" transform="translate(160 242) scale(1.1 1.1)">
+          <path d="M-8 3 C-9 31 10 28 9 3Z" fill="#df8b86" stroke="#392d26" stroke-width="1.5"/>
+          <path d="M0 4 v7" fill="none" stroke="#392d26" stroke-width="1"/>
+          <path d="M0 -8 Q-1 -4 0 0 M-15 -1 C-12 6 -4 7 0 0 C4 7 12 5 15 -2" fill="none" stroke="#392d26" stroke-width="1.75"/>
+        </g>
+        <g id="dog_patch_nose" inkscape:label="Nose" transform="translate(160 222) scale(1.1 1.05)">
+          <path d="M-15 -1 C-15 -8 -6 -12 1 -12 C9 -12 16 -8 15 -1 C14 6 5 10 0 10 C-5 10 -15 5 -15 -1Z" fill="#302923" stroke="#392d26" stroke-width="1.58"/>
+          <path d="M-10 -4 Q-8 -9 1 -8 Q3 -7 -2 -6 Q-6 -6 -10 -4Z" fill="#fff8e9" stroke="none" opacity="0.34"/>
+          <ellipse cx="5" cy="-6" rx="1" ry="1" fill="#fff8e9" stroke="none" opacity="0.38"/>
+        </g>
+        <ellipse cx="134" cy="237" rx="1.38" ry="1.38" fill="#392d26" stroke="none" opacity="0.65"/>
+        <ellipse cx="140" cy="233" rx="1.07" ry="1.07" fill="#392d26" stroke="none" opacity="0.5"/>
+        <ellipse cx="137" cy="242" rx="1.13" ry="1.13" fill="#392d26" stroke="none" opacity="0.59"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="134" cy="237" rx="1.38" ry="1.38" fill="#392d26" stroke="none" opacity="0.65"/>
+          <ellipse cx="140" cy="233" rx="1.07" ry="1.07" fill="#392d26" stroke="none" opacity="0.5"/>
+          <ellipse cx="137" cy="242" rx="1.13" ry="1.13" fill="#392d26" stroke="none" opacity="0.59"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="304" height="304" viewBox="8 28 304 304" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Pip the pig">
+  <title>Pip the pig</title>
+  <g id="pig_shoulders" inkscape:label="Shoulders">
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#e9aca1" stroke="none"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303 Q172 318 83 303Z" fill="#392d26" stroke="none" opacity="0.05"/>
+    <path d="M108 285 Q137 308 201 298 Q211 295 213 286 L187 255 L120 261Z" fill="#392d26" stroke="none" opacity="0.1"/>
+    <path d="M83 303 C97 285 119 285 124 258 L195 259 C197 283 222 285 237 303" fill="none" stroke="#392d26" stroke-width="1.84"/>
+    <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    <g transform="translate(320 0) scale(-1 1)">
+      <path d="M109 293 l-3 4 M115 293 l-2 3 M116 299 l1.5 -2 M121 295 l-1 2" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+  </g>
+  <g id="pig_head" inkscape:label="Head">
+    <g id="pig_head_shape" inkscape:label="Head shape">
+      <path d="M58 204 C56 147 94 99 155 99 C215 96 257 133 262 194 C268 249 211 289 157 288 C102 288 56 255 58 204Z" fill="#e9aca1" stroke="#392d26" stroke-width="2.32"/>
+      <path d="M61 197 C64 260 134 293 200 273 C235 262 254 235 260 209 C255 250 206 287 157 286 C96 285 56 250 61 197Z" fill="#392d26" stroke="none" opacity="0.07"/>
+    </g>
+    <g id="pig_pencil_grain" inkscape:label="Pencil grain">
+      <path d="M199.6 172.8l.7 -.4M165.9 173.1l.4 .2M236.5 171.5l.3 -.7M105.5 220.2l.12 .1M236.4 187.2l.5 .1M170.4 189l.3 -.7M179.4 144.9l.3 -.7M176.7 186.7l.12 .1M149.4 119l.7 -.4M179.1 233.7l.3 -.7M212.4 253.1l.12 .1M206.9 128.8l.7 -.4M207.3 200l.5 .1M207.3 173.2l.5 .1M115.2 192.4l.7 -.4M173.7 249.5l.12 .1M179.4 264.1l.4 .2M213.8 173.8l.5 .1M177.5 150.1l.5 .1M147.3 130.3l.12 .1M202.8 167.8l.12 .1M175.3 155.4l.4 .2M140.1 148.5l.4 .2M125.6 140.5l.7 -.4M107.2 237.5l.3 -.7M125.4 239.2l.12 .1M187.7 222.8l.7 -.4M146.4 268.3l.4 .2M129 235.9l.12 .1M240.5 190.8l.12 .1M180.3 261.5l.5 .1M127.6 239.1l.4 .2M204.3 194.1l.4 .2M197.7 171.8l.3 -.7M94.7 225.9l.7 -.4M224 175.6l.4 .2M199.9 254.7l.3 -.7M187.6 166.5l.12 .1M230.5 232.3l.4 .2M87 160.7l.3 -.7M131.1 175.5l.7 -.4M153 230l.4 .2M193.9 242.9l.5 .1M170.5 260.4l.7 -.4M186.6 250.9l.4 .2M117.4 226.7l.7 -.4M195.6 229.6l.3 -.7M92.3 220.2l.7 -.4M221.3 165.7l.12 .1M179.2 265.5l.5 .1M164.1 118.3l.5 .1M176.9 199.4l.5 .1M170.7 221.2l.4 .2M209.9 203.1l.5 .1M157.2 172.9l.7 -.4M88.1 165.3l.4 .2M137.2 269.4l.7 -.4M86.9 212.4l.12 .1M191.4 157.1l.3 -.7M115.6 141.6l.5 .1M172.5 177.2l.7 -.4M124.5 243.9l.3 -.7M194.9 217.1l.7 -.4M174.6 225.9l.7 -.4M213.3 168.6l.3 -.7M126.1 192.8l.4 .2M149.5 204.2l.5 .1M178.8 179.9l.7 -.4M159.9 131l.4 .2M212.5 141.2l.12 .1M177.2 267l.7 -.4M129.3 256.2l.3 -.7M201.9 155.2l.5 .1M207.4 219.8l.3 -.7M193.4 211.8l.3 -.7M153 132.1l.5 .1M190 141.8l.4 .2M128.5 168.4l.12 .1" fill="none" stroke="#fff8e9" stroke-width="1.7" opacity="0.23"/>
+      <path d="M171 128.9l.12 .1M141.1 231.9l.12 .1M106.4 202.1l.7 -.4M105.1 225.3l.4 .2M108.8 155l.3 -.7M190.5 236.7l.7 -.4M113.4 161.3l.4 .2M100.9 208.9l.12 .1M218.6 171.2l.7 -.4M122.2 164.2l.3 -.7M137.6 211.2l.12 .1M138.2 188.9l.4 .2M187.5 242.6l.3 -.7M142.1 186.7l.4 .2M141.1 232.1l.7 -.4M140.7 200.7l.5 .1M135.5 131.3l.5 .1M107.5 182l.12 .1M81.9 205.4l.12 .1M193.9 245.6l.7 -.4M192.9 149.6l.7 -.4M192.6 143.4l.7 -.4M159.8 127.5l.7 -.4M106.2 171.5l.3 -.7M158.1 186.4l.12 .1M95.9 192l.7 -.4M92.5 174.3l.3 -.7M127.3 185.6l.7 -.4M141.5 234.3l.5 .1M205.5 140.4l.12 .1M168.5 215.1l.7 -.4M217.8 209.6l.4 .2M159.6 184.7l.3 -.7M144.8 238.2l.7 -.4M180.7 117.9l.7 -.4M174.8 132.1l.7 -.4M229.6 185.4l.12 .1M185.6 127.1l.5 .1M137 242.2l.5 .1" fill="none" stroke="#55332a" stroke-width="1.1" opacity="0.17"/>
+    </g>
+    <g id="pig_ear_left" inkscape:label="Ear left" transform="translate(97 125) rotate(-2) scale(1 1)">
+      <path d="M-19 9 C-38 -9 -16 -62 -3 -62 C10 -61 26 -12 18 1 L8 -11 Q1 6 -11 12 Q-16 14 -19 9Z" fill="#e9aca1" stroke="#392d26" stroke-width="2.1"/>
+      <path d="M-15 0 C-20 -8 -11 -35 -5 -35 C0 -35 8 -16 6 -9 Q0 7 -8 6 Q-12 5 -15 0Z" fill="#d38b80" stroke="#392d26" stroke-width="1.37"/>
+      <path d="M-14 11 Q-9 4 -14 -2 M7 -8 Q9 -21 4 -26" fill="none" stroke="#392d26" stroke-width="1.18"/>
+      <path d="M-21 -6 l-1 -4 M-18 -12 l-1 -3 M13 -16 l1 4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+    <g id="pig_ear_right" inkscape:label="Ear right" transform="translate(227 119) rotate(8) scale(-1 1)">
+      <path d="M-19 9 C-38 -9 -16 -62 -3 -62 C10 -61 26 -12 18 1 L8 -11 Q1 6 -11 12 Q-16 14 -19 9Z" fill="#e9aca1" stroke="#392d26" stroke-width="2.1"/>
+      <path d="M-15 0 C-20 -8 -11 -35 -5 -35 C0 -35 8 -16 6 -9 Q0 7 -8 6 Q-12 5 -15 0Z" fill="#d38b80" stroke="#392d26" stroke-width="1.37"/>
+      <path d="M-14 11 Q-9 4 -14 -2 M7 -8 Q9 -21 4 -26" fill="none" stroke="#392d26" stroke-width="1.18"/>
+      <path d="M-21 -6 l-1 -4 M-18 -12 l-1 -3 M13 -16 l1 4" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+    </g>
+    <g id="pig_face" inkscape:label="Face">
+      <g id="pig_coat_markings" inkscape:label="Coat markings">
+        <g transform="translate(85 212) scale(0.91 0.91)">
+          <path d="M-6 2 l-2 3 M0 1 l-3.5 4 M-4 -5 l1 -2 M6 0 l-2.5 3 M9 6 l-1.5 2" fill="none" stroke="#392d26" stroke-width="1.12" opacity="0.68"/>
+        </g>
+        <g transform="translate(320 0) scale(-1 1)">
+          <g transform="translate(85 212) scale(0.91 0.91)">
+            <path d="M-6 2 l-2 3 M0 1 l-3.5 4 M-4 -5 l1 -2 M6 0 l-2.5 3 M9 6 l-1.5 2" fill="none" stroke="#392d26" stroke-width="1.12" opacity="0.68"/>
+          </g>
+        </g>
+        <path d="M141 119 l2 -4 M146 120 l1 -5 M152 119 l.3 -3 M155 120 v-4 M161 119 l-.5 -3" fill="none" stroke="#392d26" stroke-width="0.96" opacity="0.5"/>
+      </g>
+      <g id="pig_blush" inkscape:label="Blush">
+        <ellipse cx="99" cy="220" rx="17" ry="7.7" fill="#d87870" stroke="none" transform="rotate(-6 99 220)" opacity="0.52"/>
+        <ellipse cx="102" cy="218" rx="14" ry="6" fill="#d87870" stroke="none" transform="rotate(4 102 218)" opacity="0.25"/>
+        <g transform="translate(320 0) scale(-1 1)">
+          <ellipse cx="99" cy="220" rx="17" ry="7.7" fill="#d87870" stroke="none" transform="rotate(-6 99 220)" opacity="0.52"/>
+          <ellipse cx="102" cy="218" rx="14" ry="6" fill="#d87870" stroke="none" transform="rotate(4 102 218)" opacity="0.25"/>
+        </g>
+      </g>
+      <g id="pig_brow_left" inkscape:label="Brow left" transform="translate(119 164) rotate(-5) scale(1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="pig_eye_left" inkscape:label="Eye left" transform="translate(118 191) rotate(2)">
+        <ellipse cx="0" cy="0" rx="12.5" ry="14.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(-4 0 0)"/>
+        <path d="M-12.5 -1 Q-7.75 -20.299999999999997 0 -14.5 Q12.5 -12.76 12.5 0 Q0 -22.62 -12.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="pig_pupil_left" inkscape:label="Pupil left" transform="translate(2.23 0.64)">
+          <ellipse cx="0" cy="0" rx="7.98" ry="10.38" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="6.55" ry="8.3" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.71" cy="-4.98" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.39" cy="4.77" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-13.15 -1 C-11.0 -18.85 7.75 -20.59 13.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="pig_brow_right" inkscape:label="Brow right" transform="translate(201 163) rotate(1) scale(-1 1)">
+        <path d="M-11 2 Q-4 -4 9 0 Q12 1 9.5 1.5 Q-3 -.7 -9 2.5 Q-12 4 -11 2Z" fill="#392d26" stroke="none" opacity="0.91"/>
+      </g>
+      <g id="pig_eye_right" inkscape:label="Eye right" transform="translate(202 190) rotate(-2)">
+        <ellipse cx="0" cy="0" rx="12.5" ry="14.5" fill="#fff8e9" stroke="#392d26" stroke-width="1.48" transform="rotate(4 0 0)"/>
+        <path d="M-12.5 -1 Q-7.75 -20.299999999999997 0 -14.5 Q12.5 -12.76 12.5 0 Q0 -22.62 -12.5 0Z" fill="#392d26" stroke="none" opacity="0.19"/>
+        <g id="pig_pupil_right" inkscape:label="Pupil right" transform="translate(-2.23 0.64)">
+          <ellipse cx="0" cy="0" rx="7.98" ry="10.38" fill="#302923" stroke="none"/>
+          <ellipse cx="-0.5" cy="-0.8" rx="6.55" ry="8.3" fill="#272421" stroke="none"/>
+          <ellipse cx="-2.71" cy="-4.98" rx="1.72" ry="1.72" fill="#fffdf1" stroke="none"/>
+          <ellipse cx="2.39" cy="4.77" rx="0.72" ry="0.72" fill="#fff8e9" stroke="none" opacity="0.8"/>
+        </g>
+        <path d="M-13.15 -1 C-11.0 -18.85 7.75 -20.59 13.28 -2" fill="none" stroke="#392d26" stroke-width="1.72"/>
+      </g>
+      <g id="pig_snout" inkscape:label="Snout">
+        <g id="pig_nose" inkscape:label="Nose">
+          <path d="M124 234 C124 217 142 206 162 206 C183 205 198 219 197 235 C196 253 179 260 160 260 C139 260 124 250 124 234Z" fill="#d2847a" stroke="#392d26" stroke-width="2.04"/>
+          <path d="M129 236 Q137 261 174 254" fill="none" stroke="#392d26" stroke-width="2" opacity="0.16"/>
+          <ellipse cx="146" cy="233" rx="4.7" ry="9" fill="#7f463c" stroke="none" transform="rotate(6 146 233)"/>
+          <ellipse cx="175" cy="233" rx="4.8" ry="9" fill="#7f463c" stroke="none" transform="rotate(-6 175 233)"/>
+          <path d="M137 218 Q144 213 151 213" fill="none" stroke="#fff8e9" stroke-width="2.25" opacity="0.48"/>
+        </g>
+        <g id="pig_smile" inkscape:label="Smile">
+          <path d="M178 262 q6 0 10 -5" fill="none" stroke="#392d26" stroke-width="1.56"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
